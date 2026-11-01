@@ -1,6 +1,82 @@
 {
   "articles": [
     {
+      "id": "6e57dee758dbd144461f310d30318f1ecf9fb7e9af4d6e210813431f76f2427c",
+      "image_url": null,
+      "published_at": "2026-11-01T13:47:24Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "AI agent swarms were deployed in Minecraft to create a thriving civilization.",
+            "Fifty agent teams were used, but they failed because of bureaucratic obstacles.",
+            "The experiment showed how complex coordination can be hindered by procedural delays."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "50 AI agent teams tried to create a Minecraft civilization but got stuck in complex rules, showing limits of automated planning.",
+            "The project highlighted how \u201cbureaucracy\u201d\u2014many small, interdependent tasks\u2014can slow or halt large AI systems, even in a simple game.",
+            "The experiment was discussed on tech forums, where users noted the irony that a sandbox game exposed real-world AI coordination challenges."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "50 AI agent teams deployed in Minecraft to autonomously build a civilization.",
+            "The swarms struggled with in-game bureaucratic rules, halting progress and causing failure.",
+            "The experiment highlights limitations of current AI coordination in complex, rule\u2011heavy environments."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+      "topics": [
+        "AI Agents"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy"
+    },
+    {
+      "id": "075d6f6e4d0cc3d5152758d7bc3f9fd6d8940c248327f5bdb0618f5f8c4633ac",
+      "image_url": null,
+      "published_at": "2026-10-31T18:38:16Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "The article emphasizes memory latency as a primary performance bottleneck.",
+            "It argues that many developers overlook memory latency when optimizing.",
+            "It likely offers insights or solutions to mitigate memory latency."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "The article claims that memory latency, the delay between a request and data delivery, is the main reason for performance slowdowns.",
+            "It explains why focusing on memory speed can yield bigger gains than improving CPU speed alone.",
+            "The post sparked discussion on Hacker News, gathering 224 points and 73 comments about memory optimization strategies."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "The article argues that memory latency is the main performance bottleneck in modern computing systems.",
+            "It emphasizes that reducing memory latency yields greater speed gains than other optimizations.",
+            "The post includes discussion of memory latency\u2019s role in overall system performance."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "It's the memory latency, stupid",
+      "topics": [
+        "System Design"
+      ],
+      "url": "https://pivotlake.io/blog/its-the-memory-latency-stupid/"
+    },
+    {
       "id": "616e5ab543ddbe8e9a8045c456b538ab22d564a56b73163bf945364e08cc76ba",
       "image_url": null,
       "published_at": "2026-10-31T04:00:00Z",
@@ -37,47 +113,6 @@
         "Productivity"
       ],
       "url": "https://arxiv.org/abs/2606.11440"
-    },
-    {
-      "id": "ada7f241f614974bc57b6aac8d044e21a9b5509ce5e7d99070b479baab14a37c",
-      "image_url": null,
-      "published_at": "2026-10-31T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Rubricon automates rubric creation without human labels, sampling and refining criteria via LLM self\u2011critique and pass\u2011rate feedback.",
-            "Across five benchmarks, Rubricon rubrics align 9% better with expert\u2011authored rubrics than leading synthetic generators.",
-            "Training Qwen3.5\u20119B on HealthBench with Rubricon rubrics yields 4.5% higher performance versus the best alternative synthetic generator."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Rubricon automatically creates evaluation rubrics for language models, avoiding the need for human preference labels or manual rubric creation.",
-            "It samples many rubric options, selects the most discriminative, adds missing criteria, prunes shallow ones, and uses self\u2011critique and pass rates to refine.",
-            "Across five LLM benchmarks, Rubricon\u2019s rubrics align 9% better with expert rubrics and boost a Qwen3.5\u20119B model\u2019s HealthBench score by 4.5%."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Pipeline uses any LLM to sample multiple rubrics, selects the most discriminative, adds criteria, prunes misaligned ones, guided by observed pass rates.",
-            "Across five benchmarks, Rubricon rubrics score 9% higher alignment with expert rubrics than best synthetic methods (RRD, QSRG, OpenRubrics, agentic harnesses).",
-            "Training Qwen3.5-9B on HealthBench with Rubricon rubrics improves performance by 4.5% over training with RRD-generated rubrics."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Rubricon: Automated Rubric Generation and Refinement for LLM Evaluation and Training",
-      "topics": [
-        "AI Agents",
-        "LLMs",
-        "Backend",
-        "Machine Learning"
-      ],
-      "url": "https://arxiv.org/abs/2610.38220"
     },
     {
       "id": "6c4df3fa24e47b4fd2b49713a8f0069eccebed83bc4bd780417078b2348a1251",
@@ -119,6 +154,47 @@
         "Machine Learning"
       ],
       "url": "https://arxiv.org/abs/2610.38342"
+    },
+    {
+      "id": "ada7f241f614974bc57b6aac8d044e21a9b5509ce5e7d99070b479baab14a37c",
+      "image_url": null,
+      "published_at": "2026-10-31T04:00:00Z",
+      "source": "arXiv cs.AI",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Rubricon automates rubric creation without human labels, sampling and refining criteria via LLM self\u2011critique and pass\u2011rate feedback.",
+            "Across five benchmarks, Rubricon rubrics align 9% better with expert\u2011authored rubrics than leading synthetic generators.",
+            "Training Qwen3.5\u20119B on HealthBench with Rubricon rubrics yields 4.5% higher performance versus the best alternative synthetic generator."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Rubricon automatically creates evaluation rubrics for language models, avoiding the need for human preference labels or manual rubric creation.",
+            "It samples many rubric options, selects the most discriminative, adds missing criteria, prunes shallow ones, and uses self\u2011critique and pass rates to refine.",
+            "Across five LLM benchmarks, Rubricon\u2019s rubrics align 9% better with expert rubrics and boost a Qwen3.5\u20119B model\u2019s HealthBench score by 4.5%."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Pipeline uses any LLM to sample multiple rubrics, selects the most discriminative, adds criteria, prunes misaligned ones, guided by observed pass rates.",
+            "Across five benchmarks, Rubricon rubrics score 9% higher alignment with expert rubrics than best synthetic methods (RRD, QSRG, OpenRubrics, agentic harnesses).",
+            "Training Qwen3.5-9B on HealthBench with Rubricon rubrics improves performance by 4.5% over training with RRD-generated rubrics."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Rubricon: Automated Rubric Generation and Refinement for LLM Evaluation and Training",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Backend",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.38220"
     },
     {
       "id": "c96e60615b776091ec7141e856d68be24dccfdb15dc790f96d4c92c401db982d",
@@ -633,6 +709,45 @@
       "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
     },
     {
+      "id": "a395c7da350b5086cc15f6b616a71f222298172ced3c491458f1fd1d38e79b77",
+      "image_url": null,
+      "published_at": "2026-10-28T13:15:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "OpenAI and ServiceNow deepen partnership, integrating OpenAI models and agents into ServiceNow platform.",
+            "ServiceNow workflows are now accessible within ChatGPT and Codex, enhancing AI-driven automation.",
+            "The collaboration expands enterprise workflow capabilities, linking AI services across both platforms."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "OpenAI and ServiceNow broaden partnership to enhance enterprise workflows.",
+            "OpenAI models and agents are now embedded in ServiceNow.",
+            "ServiceNow workflows can now be accessed through ChatGPT and Codex."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "OpenAI models and agents are now integrated into ServiceNow, enhancing platform automation and AI capabilities.",
+            "ServiceNow workflows are incorporated into ChatGPT and Codex, enabling AI-driven process automation across applications.",
+            "The partnership expansion targets enterprise workflows, broadening AI integration across business operations."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/openai-servicenow-partnership-expansion"
+    },
+    {
       "id": "f10c14217170b02a480e018fb208a9566f7652215ff3538f230e17e51b01282e",
       "image_url": null,
       "published_at": "2026-10-28T12:55:00Z",
@@ -673,6 +788,45 @@
         "System Design"
       ],
       "url": "https://martinfowler.com/fragments/2026-10-28.html"
+    },
+    {
+      "id": "709cc8e2bd467b7916899fb3ec62dbecfa135fc3209b011a85a1239ca7c1f0f6",
+      "image_url": null,
+      "published_at": "2026-10-28T09:30:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Legora develops an agentic operating system that integrates OpenAI models to streamline legal processes.",
+            "The platform employs ChatGPT and Codex to accelerate workflows and enhance contract analysis capabilities.",
+            "By automating routine tasks, Legora enables lawyers to dedicate more time to high\u2011value, strategic work."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Legora builds an agentic operating system that automates legal tasks.",
+            "It uses OpenAI models, ChatGPT, and Codex to speed workflows and expand contract analysis.",
+            "This frees lawyers to focus on higher\u2011value work, like strategy and client advice."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Legora develops an agentic operating system tailored for legal work, integrating AI to streamline processes.",
+            "It leverages OpenAI models, including ChatGPT and Codex, to accelerate legal workflows and automate routine tasks.",
+            "The platform expands contract analysis capabilities, freeing lawyers to focus on higher\u2011value strategic work."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Legora is building the agentic operating system for legal work",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/legora"
     },
     {
       "id": "190913b96a96b9057743dfbae00f88937970599626474104eabe5f00b39e498a",
@@ -1535,14 +1689,14 @@
       "url": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/"
     }
   ],
-  "generated_at": "2026-10-31T14:07:57.233837Z",
+  "generated_at": "2026-11-01T14:40:13.255613Z",
   "topic_counts": {
-    "AI Agents": 26,
+    "AI Agents": 29,
     "Backend": 17,
-    "LLMs": 27,
+    "LLMs": 29,
     "Machine Learning": 19,
     "Other": 33,
-    "System Design": 18
+    "System Design": 19
   },
   "topics": [
     "AI Agents",

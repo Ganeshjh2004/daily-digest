@@ -346,6 +346,88 @@
       ],
       "url": "https://arxiv.org/abs/2610.28706"
     },
+    "074fde187f687eacc1ee9c1b674534b105c4ce54214c774eaf6ca7a328c962e9": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-21T00:00:00Z",
+      "source": "Python Insider",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Python 3.15.1, 3.14.9, and 3.13.17 released as certified security updates.",
+            "These releases address security vulnerabilities in their respective Python 3.15, 3.14, and 3.13 branches.",
+            "Users should update to these versions to maintain secure Python environments."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Python 3.15.1, 3.14.9, and 3.13.17 have been released.",
+            "These are certified security releases, meaning they meet official safety standards.",
+            "They fix vulnerabilities and improve stability for users of those Python versions."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Python 3.15.1 released as a certified security update, addressing vulnerabilities identified in the 3.15 series.",
+            "Python 3.14.9 also issued as a certified security patch, closing known security issues in the 3.14 branch.",
+            "Python 3.13.17 follows suit, providing a certified security fix for the 3.13 line."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Python 3.15.1, 3.14.9 and 3.13.17 are out",
+      "topics": [
+        "Python"
+      ],
+      "url": "https://blog.python.org/2026/10/python-3151-3149-31317/"
+    },
+    "075d6f6e4d0cc3d5152758d7bc3f9fd6d8940c248327f5bdb0618f5f8c4633ac": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-31T18:38:16Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "The article emphasizes memory latency as a primary performance bottleneck.",
+            "It argues that many developers overlook memory latency when optimizing.",
+            "It likely offers insights or solutions to mitigate memory latency."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "The article claims that memory latency, the delay between a request and data delivery, is the main reason for performance slowdowns.",
+            "It explains why focusing on memory speed can yield bigger gains than improving CPU speed alone.",
+            "The post sparked discussion on Hacker News, gathering 224 points and 73 comments about memory optimization strategies."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "The article argues that memory latency is the main performance bottleneck in modern computing systems.",
+            "It emphasizes that reducing memory latency yields greater speed gains than other optimizations.",
+            "The post includes discussion of memory latency\u2019s role in overall system performance."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "It's the memory latency, stupid",
+      "topics": [
+        "System Design"
+      ],
+      "url": "https://pivotlake.io/blog/its-the-memory-latency-stupid/"
+    },
     "075fed980e67c694db46cedaac3bb03714e2e805b3a4b8d5ecbdb92fb4704bd4": {
       "image_url": null,
       "last_seen": "2026-10-25T12:56:15.750533Z",
@@ -471,6 +553,48 @@
         "Python"
       ],
       "url": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/"
+    },
+    "088cdea1352ec333cbed0e7b0afe52613f6ce957ab1fb5abd14475cd9f0e09c7": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-06-01T13:51:18Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Beyond large language models, the article argues that scalable AI adoption in enterprises hinges on robust agent logic.",
+            "It emphasizes that agent logic enables context-aware decision making, task automation, and integration across business processes.",
+            "The piece outlines challenges and best practices for implementing agent-based AI solutions at scale."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Large language models (LLMs) can generate text, but they lack built\u2011in reasoning and control needed for large\u2011scale business use.",
+            "Agent logic adds rules, goals, and feedback loops so AI can act autonomously, make decisions, and adapt to changing data.",
+            "Enterprise AI succeeds when agents are governed, auditable, and integrated with existing workflows, ensuring safety, compliance, and scalability."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "LLMs alone cannot scale enterprise AI; the article argues for integrating agent logic to manage complex workflows.",
+            "Agent logic provides structured reasoning, decision-making, and autonomy essential for scalable AI deployments in business contexts.",
+            "The piece examines specific mechanisms, frameworks, and versioning of agent logic that enable reliable, large-scale enterprise AI adoption."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Beyond LLMs: Why Scalable Enterprise AI Adoption Depends on Agent Logic",
+      "topics": [
+        "AI Agents",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/ibm-research/agent-logic-and-scalable-ai-adoption"
     },
     "09d1d26fa19dd694ec40f7bb3bc136d48191abcd2b19156a45d7567a4b7fa32e": {
       "image_url": null,
@@ -2764,6 +2888,89 @@
       ],
       "url": "https://arxiv.org/abs/2610.33129"
     },
+    "40218e5a7e864572f21dce0fdf8f8d0b07410c0913460d61d3ab9a6c5877fd6c": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-20T17:03:38Z",
+      "source": "AWS News Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Amazon ECS Gateway is a new account-level resource.",
+            "It simplifies ingress networking for containerized workloads.",
+            "It dynamically provisions and manages infrastructure, creating resources directly in your account."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Amazon ECS Gateway is a new account-level resource that simplifies ingress networking for containerized workloads.",
+            "It dynamically provisions and manages the necessary infrastructure directly in your account.",
+            "Ingress means the entry point for traffic into your services."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Amazon ECS Gateway is a new account-level resource that provides a fully\u2011managed ingress solution for ECS services.",
+            "It simplifies ingress networking by dynamically provisioning and managing the necessary infrastructure on your behalf.",
+            "All resources created by ECS Gateway reside directly in your AWS account, ensuring full control and visibility."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Introducing Amazon ECS Gateway: A fully-managed ingress solution for ECS services",
+      "topics": [
+        "Cloud"
+      ],
+      "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-ecs-gateway-a-fully-managed-ingress-solution-for-ecs-services/"
+    },
+    "42b1adc7739ed11ab68a4ef4b96542527bc3845c68d129760b1817642c673a74": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-06-02T14:13:23Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Holo3.1: Fast & Local Computer Use Agents.",
+            "Focuses on rapid local computer interactions.",
+            "Designed for efficient on-device usage."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Holo3.1 is a software framework that creates quick, local computer-use agents.",
+            "These agents run directly on the user's machine, avoiding network delays.",
+            "The system focuses on speed and local processing for better privacy and reliability."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Holo3.1: Fast & Local Computer Use Agents.",
+            "Focuses on rapid deployment of local agents.",
+            "Emphasizes local computing efficiency."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Holo3.1: Fast & Local Computer Use Agents",
+      "topics": [
+        "AI Agents",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/Hcompany/holo31"
+    },
     "432c23c0dd1c00f1ba41d7bd12b90441ba2e9fa6410bb9bf491586c911b2c75b": {
       "image_url": null,
       "last_seen": "2026-10-20T13:13:12.391645Z",
@@ -3243,7 +3450,7 @@
     },
     "4c9c2f788cfedfab4c17904623c5e66d71c947f4b3a955a86d2473c1295ef637": {
       "image_url": null,
-      "last_seen": "2026-10-31T14:07:57.233837Z",
+      "last_seen": "2026-11-01T14:40:13.255613Z",
       "published_at": "2018-01-18T08:00:00Z",
       "source": "OpenAI News",
       "source_type": "rss",
@@ -3315,6 +3522,48 @@
         "System Design"
       ],
       "url": "https://arxiv.org/abs/2610.28987"
+    },
+    "4de8c57f473bc55c73072e54061acdbf871d2f4366923b54b1fec6e94d336bf7": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-06-04T00:00:00Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "The article discusses the design of the hf CLI to serve as an agent-optimized interface for interacting with the Hub.",
+            "It outlines how the CLI streamlines workflows by integrating agent-based features for efficient data handling and automation.",
+            "The piece highlights key design principles and implementation strategies that enhance usability and performance for Hub users."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "The hf CLI lets users interact with the Hugging Face Hub\u2014a place where models are stored\u2014using simple commands like upload or download.",
+            "It uses an agent\u2011style design, meaning the CLI can automatically handle tasks such as authentication, versioning, and error recovery.",
+            "The goal is to make model management faster and more reliable, so developers can focus on building AI instead of managing files."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "The hf CLI is engineered as an agent\u2011optimized interface for interacting with the Hub, prioritizing automation and scriptability.",
+            "Design emphasizes modular command structure, clear API bindings, and lightweight dependencies to support rapid agent workflows.",
+            "The CLI integrates Hub authentication, data retrieval, and model deployment, enabling agents to manage resources programmatically."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Designing the hf CLI as an agent-optimized way to work with the Hub",
+      "topics": [
+        "AI Agents",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/hf-cli-for-agents"
     },
     "4e33c3e8216e3e5b8a4804622ba8cde656ee244fc0f404764df963bd536b3ca5": {
       "image_url": null,
@@ -4950,7 +5199,7 @@
     },
     "689d78c6e007ab8e2c4f1996bb4d798c0801548871029acd469c087e5a6afc90": {
       "image_url": null,
-      "last_seen": "2026-10-31T14:07:57.233837Z",
+      "last_seen": "2026-11-01T14:40:13.255613Z",
       "published_at": "2026-09-22T00:00:00Z",
       "source": "Hugging Face Blog",
       "source_type": "rss",
@@ -5329,6 +5578,47 @@
       ],
       "url": "https://arxiv.org/abs/2610.35942"
     },
+    "6e57dee758dbd144461f310d30318f1ecf9fb7e9af4d6e210813431f76f2427c": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-11-01T13:47:24Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "AI agent swarms were deployed in Minecraft to create a thriving civilization.",
+            "Fifty agent teams were used, but they failed because of bureaucratic obstacles.",
+            "The experiment showed how complex coordination can be hindered by procedural delays."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "50 AI agent teams tried to create a Minecraft civilization but got stuck in complex rules, showing limits of automated planning.",
+            "The project highlighted how \u201cbureaucracy\u201d\u2014many small, interdependent tasks\u2014can slow or halt large AI systems, even in a simple game.",
+            "The experiment was discussed on tech forums, where users noted the irony that a sandbox game exposed real-world AI coordination challenges."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "50 AI agent teams deployed in Minecraft to autonomously build a civilization.",
+            "The swarms struggled with in-game bureaucratic rules, halting progress and causing failure.",
+            "The experiment highlights limitations of current AI coordination in complex, rule\u2011heavy environments."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+      "topics": [
+        "AI Agents"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy"
+    },
     "6f8368ac763b73731923fdf243c388a7d207e8e71307ee44061b49625d794f6b": {
       "image_url": null,
       "last_seen": "2026-10-20T06:36:59.721459Z",
@@ -5414,6 +5704,48 @@
         "LLMs"
       ],
       "url": "https://openai.com/index/klarna"
+    },
+    "709cc8e2bd467b7916899fb3ec62dbecfa135fc3209b011a85a1239ca7c1f0f6": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-28T09:30:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Legora develops an agentic operating system that integrates OpenAI models to streamline legal processes.",
+            "The platform employs ChatGPT and Codex to accelerate workflows and enhance contract analysis capabilities.",
+            "By automating routine tasks, Legora enables lawyers to dedicate more time to high\u2011value, strategic work."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Legora builds an agentic operating system that automates legal tasks.",
+            "It uses OpenAI models, ChatGPT, and Codex to speed workflows and expand contract analysis.",
+            "This frees lawyers to focus on higher\u2011value work, like strategy and client advice."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Legora develops an agentic operating system tailored for legal work, integrating AI to streamline processes.",
+            "It leverages OpenAI models, including ChatGPT and Codex, to accelerate legal workflows and automate routine tasks.",
+            "The platform expands contract analysis capabilities, freeing lawyers to focus on higher\u2011value strategic work."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Legora is building the agentic operating system for legal work",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/legora"
     },
     "7100a9423b909b319969f6f3d4d8c2faf20067c1d7e918a71dd8df8d23ad9af8": {
       "image_url": null,
@@ -5676,6 +6008,47 @@
         "Backend"
       ],
       "url": "https://openai.com/index/basis"
+    },
+    "77282c79df25665fe4f3c9dd560970f7c1c13fb9012ef3895dce7fc81e50a430": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-22T20:33:10Z",
+      "source": "AWS News Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "AWS Continuum for code vulnerabilities is a new AI-driven security service that automatically finds, validates, and prioritizes code vulnerabilities.",
+            "It delivers ready-to-review fixes as pull requests, replacing hours of manual investigation and days of cross-team coordination.",
+            "The service is now generally available, offering a streamlined approach to code security management."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "AWS Continuum is a new AI-powered service that automatically finds and checks code vulnerabilities in your environment.",
+            "It prioritizes the most critical issues and creates ready-to-review pull requests to fix them quickly.",
+            "This replaces hours of manual work and days of team coordination with faster, automated fixes."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "AWS Continuum for code vulnerabilities, now generally available, uses AI to automatically detect code vulnerabilities across your environment.",
+            "The service validates and prioritizes findings, then generates ready\u2011to\u2011review pull requests with fixes, cutting hours of manual investigation.",
+            "This automation replaces days of cross\u2011team coordination, streamlining vulnerability remediation directly in your code repository."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "AWS Continuum for code vulnerabilities is now generally available",
+      "topics": [
+        "Cloud"
+      ],
+      "url": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/"
     },
     "7835b0b036cfe198fc49ffdaad831022245d9019590195edd8098043554a24e1": {
       "image_url": null,
@@ -6277,6 +6650,47 @@
         "LLMs"
       ],
       "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
+    },
+    "8566195c9f888e1fef6dfd98cf186649208cf774c7e2c58fadde57cb69ec3324": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-22T17:21:30Z",
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "GitHub Bug Bounty team highlights researcher @r31n during Cybersecurity Awareness Month.",
+            "The post explores @r31n\u2019s research approach, preferred bug classes, and tips for aspiring hackers.",
+            "Focus on how bug bounty experience sharpens security skills and encourages community learning."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Bug bounty programs let researchers test real software, improving their security skills by finding and fixing vulnerabilities\u2014issues that could let attackers steal data.",
+            "The featured researcher @r31n shares a methodical approach: study code, identify patterns, use tools, and document findings to learn new attack techniques.",
+            "Advice for aspiring hackers: start small, practice patience, respect rules, and keep learning\u2014bug bounty is a safe way to sharpen hacking skills."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "GitHub Bug Bounty team highlights researcher @r31n during Cybersecurity Awareness Month, showcasing their unique research approach.",
+            "@r31n discusses favorite bug classes, detailing how bug bounty hunting sharpens security skills.",
+            "The post offers practical advice for aspiring hackers, emphasizing skill development through bug bounty participation."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "How bug bounty sharpens one researcher\u2019s security skills",
+      "topics": [
+        "Productivity"
+      ],
+      "url": "https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/"
     },
     "85ae60baefcbcf5cc062bfce52911d7300326c4796ff56b904e647dc97384eaa": {
       "image_url": null,
@@ -7484,6 +7898,48 @@
       ],
       "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency"
     },
+    "a395c7da350b5086cc15f6b616a71f222298172ced3c491458f1fd1d38e79b77": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-28T13:15:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "OpenAI and ServiceNow deepen partnership, integrating OpenAI models and agents into ServiceNow platform.",
+            "ServiceNow workflows are now accessible within ChatGPT and Codex, enhancing AI-driven automation.",
+            "The collaboration expands enterprise workflow capabilities, linking AI services across both platforms."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "OpenAI and ServiceNow broaden partnership to enhance enterprise workflows.",
+            "OpenAI models and agents are now embedded in ServiceNow.",
+            "ServiceNow workflows can now be accessed through ChatGPT and Codex."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "OpenAI models and agents are now integrated into ServiceNow, enhancing platform automation and AI capabilities.",
+            "ServiceNow workflows are incorporated into ChatGPT and Codex, enabling AI-driven process automation across applications.",
+            "The partnership expansion targets enterprise workflows, broadening AI integration across business operations."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/openai-servicenow-partnership-expansion"
+    },
     "a552db5e754f1076506dc8c96c03d4d71af076a248fb8cef25ec49a8e66906a8": {
       "image_url": null,
       "last_seen": "2026-10-24T12:59:25.109510Z",
@@ -8345,7 +8801,7 @@
     },
     "bd2a7f12ec033efae496309323fbceb5a04f5cd0ef5d7e044fd5193346817f56": {
       "image_url": null,
-      "last_seen": "2026-10-31T14:07:57.233837Z",
+      "last_seen": "2026-11-01T14:40:13.255613Z",
       "published_at": "2020-01-23T08:00:00Z",
       "source": "OpenAI News",
       "source_type": "rss",
@@ -8635,6 +9091,47 @@
         "Productivity"
       ],
       "url": "https://kubernetes.io/blog/2026/05/26/reconciling-unfixed-kubernetes-cves/"
+    },
+    "c59142aad3a717b875d2006884606848f9530a186a95383c4c7e572935374417": {
+      "image_url": null,
+      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "published_at": "2026-10-20T16:05:03Z",
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Three Java Champions demonstrate how GitHub Copilot helps solve coding challenges and speed up development while keeping human oversight.",
+            "They use Copilot to generate code snippets, suggest fixes, and reduce boilerplate, allowing developers to focus on higher\u2011level design and problem solving.",
+            "The post emphasizes that Copilot augments productivity but humans remain responsible for reviewing, testing, and approving the final code output."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Java Champions are top Java developers who use GitHub Copilot, an AI coding assistant, to solve problems quickly.",
+            "Copilot speeds up development by suggesting code, letting developers focus on design and testing.",
+            "They keep humans in control, reviewing Copilot\u2019s output to ensure quality and responsibility."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Three Java Champions leverage GitHub Copilot to quickly generate Java code snippets, reducing boilerplate and speeding up feature implementation.",
+            "They use Copilot to troubleshoot complex bugs, allowing the tool to suggest fixes while developers validate and refine the solutions.",
+            "The champions emphasize human oversight, ensuring Copilot\u2019s output is reviewed, maintaining code quality and accountability in the development process."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "How 3 Java Champions are using GitHub Copilot for increased productivity",
+      "topics": [
+        "Productivity"
+      ],
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/"
     },
     "c6bd955905173ff0249726973c19445fe2d9676e911c64462a7a5ee54cc9006a": {
       "image_url": null,

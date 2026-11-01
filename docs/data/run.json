@@ -1,19 +1,19 @@
 {
-  "duration_s": 217.591,
+  "duration_s": 160.912,
   "errors": [],
-  "finished_at": "2026-10-31T14:07:57.233837Z",
+  "finished_at": "2026-11-01T14:40:13.255613Z",
   "metrics": {
-    "duration_s": 217.591,
+    "duration_s": 160.912,
     "feeds_ok": 12,
     "feeds_total": 12,
-    "items_parsed": 3030,
-    "items_unique": 3024,
-    "summaries_failed": 1,
-    "summaries_ok": 35,
+    "items_parsed": 2425,
+    "items_unique": 2419,
+    "summaries_failed": 0,
+    "summaries_ok": 36,
     "tokens_total": 0
   },
   "model": "openai/gpt-oss-20b",
-  "run_id": "5eae2909e00e44c4b2c9b16c5b7af707",
-  "started_at": "2026-10-31T14:04:19.642746Z",
-  "status": "partial"
+  "run_id": "08ca4fa1e24b4ed389bbe97162a8d3a7",
+  "started_at": "2026-11-01T14:37:32.343284Z",
+  "status": "success"
 }
