@@ -1,6 +1,288 @@
 {
   "articles": [
     {
+      "id": "064956c241761010954d0f6f0b2e2bf3169aa21109c84bb574d71bbe5209a134",
+      "image_url": null,
+      "published_at": "2026-11-02T17:16:17Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Subvocal, a YC F26 startup, creates smart glasses that translate silent mouth movements into text, enabling discreet computer interaction.",
+            "The founders, former Georgia Tech CS students, built a hackathon EMG prototype, discovered limitations like sweat and electrode placement, prompting a shift in approach.",
+            "After raising a pre\u2011seed round from Afore Capital, they are pursuing improved sensing technology to replace uncomfortable EMG electrodes."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Founders Aarush and Arnav built smart glasses that let users speak silently to a computer, converting mouth movements into text at speech speed.",
+            "They first tried EMG electrodes to read facial muscle signals, but issues like sweat, interference, and discomfort made the approach impractical.",
+            "After a hackathon prototype, they raised a pre\u2011seed round from Afore Capital and decided to pursue a more viable silent\u2011speech solution."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Smart glasses decode silent speech via EMG electrodes, converting mouth movements to text at speech speed.",
+            "Prototype built in 36 hours at TreeHacks, letter\u2011level janky, inspired by MIT\u2019s AlterEgo silent\u2011speech system.",
+            "EMG issues\u2014sweat, interference, placement variability, discomfort\u2014prompted pivot after pre\u2011seed from Afore Capital."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Show HN: Subvocal \u2013 Talk to your computer without making noise",
+      "topics": [
+        "Backend",
+        "Machine Learning"
+      ],
+      "url": "https://subvocal.company/"
+    },
+    {
+      "id": "3e8a8aa6133203ad0272a68b6ba234b137d61e40b6918cd0dde479e511d07cc0",
+      "image_url": null,
+      "published_at": "2026-11-02T17:05:25Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Momentic builds autonomous QA agents that plan, explore, and bug\u2011bash controls and user flows across web, iOS, Android, and soon desktop apps.",
+            "Founders Wei\u2011Wei and Jeff, ex\u2011engineers from Robinhood, Retool, WeWork, and Qualtrics, created Momentic after struggling with Playwright, Selenium, and LLM test generation.",
+            "Their goal is to automate tedious software testing, reduce maintenance of hard\u2011coded tests, and improve bug detection as coding\u2011agent adoption grows."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Momentic creates QA agents that autonomously plan, explore, and bug\u2011bash controls and user flows in web, iOS, Android, and soon desktop apps to catch bugs.",
+            "Founders Wei\u2011Wei and Jeff, former engineers at Robinhood, Retool, WeWork, and Qualtrics, built Momentic to replace painful manual testing tools like Playwright and Selenium.",
+            "They use large language models (LLMs) to generate tests, but LLMs often create useless tests and lack visual understanding, prompting a search for better automation."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Momentic: QA agents autonomously plan, explore, bug\u2011bash controls and user flows across web, iOS, Android, soon desktop.",
+            "Built by ex\u2011Robinhood, Retool, WeWork, Qualtrics engineers, it tackles Playwright/Selenium hardcoding and LLM test\u2011generation pitfalls.",
+            "On DeepSWE v1.1, Sonnet 5.5 achieved 66.2% pass when banned from writing tests, versus 65.3% when allowed."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Launch HN: Momentic (YC W24) \u2013 Agents that catch bugs by using your app",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Machine Learning",
+        "Productivity"
+      ],
+      "url": "https://momentic.ai/"
+    },
+    {
+      "id": "163964ef4da25ae5e8ffb58a170509d3e08aee5c605e685e16da07020c609876",
+      "image_url": null,
+      "published_at": "2026-11-02T16:45:48Z",
+      "source": "AWS News Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "GPT-6.1 Terra launched on Bedrock, expanding AWS's generative AI offerings.",
+            "AWS Step Functions can now serve as agent tools, allowing trusted workflows to be invoked without rewriting.",
+            "The roundup highlighted reach over model power, showcasing new agentic integrations."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "AWS released GPT\u20116.1 Terra on Bedrock, a new large\u2011language model that expands AI capabilities on Amazon\u2019s cloud platform.",
+            "Step Functions, which coordinates 220+ AWS services, can now be used by AI agents\u2014software that performs tasks\u2014letting teams call trusted workflows without rewriting code.",
+            "The focus of this week\u2019s releases was on \u201creach\u201d \u2013 making powerful models and tools available to more users, rather than just improving performance."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "GPT-6.1 Terra launched on Bedrock, expanding model reach and capabilities for developers.",
+            "AWS Step Functions can now serve as agent tools, enabling existing 220+ service workflows to be invoked without code rewrites.",
+            "Additional updates include new agentic features and expanded integrations across AWS services."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Cloud"
+      ],
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/"
+    },
+    {
+      "id": "e57b899ea5daf33b14646a150a216795837881e2aa3ef9c03d905100cc2f6ea7",
+      "image_url": null,
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Introduces a Google Cloud Dataflow system that co\u2011designs autoscaling and prefix\u2011aware batching for hybrid streaming ML workloads.",
+            "Achieves 1.5\u20132\u00d7 higher throughput for LLM inference while keeping latency comparable to existing pipelines.",
+            "Reduces peak resource usage by up to 75% and tail latency by 84% versus current streaming data processing systems."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Streaming data analytics lets businesses spot opportunities and risks quickly by analyzing data in real time.",
+            "Current streaming systems move data well but struggle with GPU\u2011heavy tasks like large language model inference.",
+            "A new Google Cloud Dataflow design uses autoscaling, mixed\u2011hardware workers, and prefix\u2011aware batching to boost throughput 1.5\u20112\u00d7, cut latency, and save up to 75% resources."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Google Cloud Dataflow system for hybrid streaming ML, featuring co\u2011designed autoscaling on heterogeneous worker pools and prefix\u2011aware batching.",
+            "Achieves 1.5\u00d7\u20132\u00d7 higher throughput for LLM inference while keeping latency comparable to baseline pipelines.",
+            "Yields up to 75% peak resource savings and 84% lower peak tail latency versus existing streaming data processing systems."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Accelerated Dataflow: scaling inference in streaming data analytics with efficiency",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Backend",
+        "System Design",
+        "Machine Learning",
+        "Cloud"
+      ],
+      "url": "https://arxiv.org/abs/2610.22731"
+    },
+    {
+      "id": "f57015a62944f2b5d1663c5157d6e7b34ff7ea01a1e8e5b546fdd7d0cd7c95ef",
+      "image_url": null,
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Apriel Voice 27B Preview is an open speech-language model that integrates speech, reasoning, and tool use within a shared backbone, supporting text and image inputs.",
+            "The model, based on post-trained Gemma 4 26B-A4B, processes speech directly, generating responses and tool calls without a dialogue model, trained via a two-stage procedure.",
+            "It achieves performance: 98.90 on Big Bench Audio, 81.13 on Speech-BFCL, 65.51% task success on \u03c4-Voice, with 1.91s latency, and is deployed on a platform."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Apriel Voice 27B Preview is an open speech-language model that can listen, understand context, and use tools, built on the Gemma 4 26B-A4B checkpoint.",
+            "It learns speech in two stages: first it learns to hear, then it fine\u2011tunes reasoning and tool calls using data, text replay, and loss tricks.",
+            "The model scores high on audio benchmarks (\u224899/81), runs in ~2 s, and is deployed on a custom platform for real\u2011time voice interaction."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Apriel Voice 27B Preview: open speech\u2011language model built on Gemma 4 26B\u2011A4B, unifying speech, text, image modalities with a shared reasoning backbone.",
+            "Two\u2011stage training: stage 1 establishes speech interface; stage 2 jointly fine\u2011tunes projector/backbone via supervised fine\u2011tuning, text replay, cross\u2011entropy and forward KL supervision.",
+            "Achieves 98.90 Big Bench Audio, 81.13 Speech\u2011BFCL, 65.51% \u03c4\u2011Voice success, 1.91 s latency, 51.27% EVA accuracy, 74.13% experience pass@1; deployed on custom serving platform."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Apriel Voice 27B Preview: An Open Model for Speech, Reasoning, and Tool Use",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "System Design",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.40738"
+    },
+    {
+      "id": "e04acf25e83a1c9dfc237bb0de6bf694c783e3cdc551f1d23a14c73fbaa3530c",
+      "image_url": null,
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Study compares centralized, consensus, and independent LLM teams in perimeter defense simulation, measuring breach rates under varied network conditions.",
+            "Consensus team achieved lowest breach rate (15%), while central commander and independent agents had 32% and 29% respectively; limited radio range increased commander breaches.",
+            "Adding a one\u2011sentence forewarning in prompts reduced misidentification of disguised intruders from ~60% to 0\u201125%, highlighting prompt design impact."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [],
+          "status": "failed"
+        },
+        "technical": {
+          "bullets": [
+            "Auction-based consensus team achieved 15% breach rate, beating central commander (32%) and independent agents (29%) across five network conditions; limited radio range only affected commander.",
+            "LLM authority raised breaches by 38 points; intruders disguised as taxidermy bird drones misidentified 59\u201161% of the time, dropping to 0\u201125% with a forewarning prompt.",
+            "Dedicated external conflict resolution protocol in the LLM team yielded the fewest breaches; code available at https://github.com/the-kas-lab/consensus-within-competition-between."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Consensus Within, Competition Between: Decentralized LLM Teams for Perimeter Defense",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "System Design",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.41044"
+    },
+    {
+      "id": "badcddece32c5b3e2e2bb497d4858efd72e2d0c4dd2625d549b8ea6619a972e8",
+      "image_url": null,
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "LLM-based visit preparation agent guided patients before appointments, gathering context, setting expectations, and generating prioritized questions.",
+            "In a randomized study of 802 adults, the agent achieved 16.6% higher comprehensive preparation and 8.5% higher context alignment than control.",
+            "Patient surveys reported 16.8% greater visit preparedness, 14.3% higher confidence in questions, and improved safety and appropriateness across all arms."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Study tested an AI chatbot that helps patients prepare for doctor visits by collecting medical info, setting expectations, and creating a question list.",
+            "In a randomized trial with 802 U.S. adults, the AI tool improved preparation by 16.6% and patient confidence by 14.3% compared to a basic chatbot.",
+            "The AI maintained safety and appropriateness, with 98.9% of sessions matching patients\u2019 health context, showing it can reliably support visit readiness."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "LLM\u2011based visit prep agent (standard/concise) collected clinical context, set expectations, generated prioritized questions and summary, outperforming control in 866 Google Health app sessions.",
+            "Clinician reviews: agent achieved 16.6% higher comprehensive prep (67.2% vs 50.6%) and 8.5% higher context alignment (98.9% vs 90.4%).",
+            "Patient surveys: 16.8% higher preparedness, 14.3% higher confidence in questions, with 12% higher overall readiness, while maintaining medical safety and appropriateness."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "A prospective randomized study of patient-centered AI for clinical visit preparation",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Productivity",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.41437"
+    },
+    {
       "id": "6e57dee758dbd144461f310d30318f1ecf9fb7e9af4d6e210813431f76f2427c",
       "image_url": null,
       "published_at": "2026-11-01T13:47:24Z",
@@ -1073,6 +1355,84 @@
       "url": "https://arxiv.org/abs/2610.35890"
     },
     {
+      "id": "1e3ebf94e41ebe19793bfa16d9a1ceac171abfb39683d16886169781f84081b8",
+      "image_url": null,
+      "published_at": "2026-10-27T15:00:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Retell leverages OpenAI models to support 100 million monthly calls.",
+            "GPT-6 Astra achieves top performance on Retell\u2019s voice agent benchmark.",
+            "Codex contributes to a $1.6M annual revenue run rate per employee."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Retell uses OpenAI models to power 100 million monthly calls.",
+            "GPT-6 Astra is a new model that outperforms Retell\u2019s voice agent tests.",
+            "Codex, an OpenAI code\u2011generation tool, helps Retell reach $1.6 million annual revenue per employee."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Retell leverages OpenAI's GPT-6 Astra to achieve top performance on its voice agent benchmark, supporting 100M monthly calls.",
+            "Codex integration drives revenue, enabling a $1.6M annual run rate per employee for the company.",
+            "The combination of GPT-6 Astra and Codex underpins Retell\u2019s scalable voice AI platform, powering millions of interactions daily."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Retell uses OpenAI models to help power 100M monthly calls",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/retell-ai"
+    },
+    {
+      "id": "c417f8e3d39d0b893c07541bfe85fce19056b39882f88193551609651d5af4ff",
+      "image_url": null,
+      "published_at": "2026-10-27T07:00:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "OpenAI and Oracle are expanding their partnership to integrate business applications into ChatGPT.",
+            "The collaboration will embed AI agents within ChatGPT, enhancing user interaction with enterprise tools.",
+            "Oracle will leverage this integration to launch new offerings powered by OpenAI\u2019s technology."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "OpenAI and Oracle expand their partnership to integrate more services.",
+            "ChatGPT will host business applications and AI agents from Oracle.",
+            "The collaboration powers new Oracle products and enhances AI capabilities."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "OpenAI and Oracle expand partnership to integrate Oracle business applications into ChatGPT, enabling users to access enterprise tools directly within the chat interface.",
+            "The collaboration introduces AI agents that can interact with Oracle services inside ChatGPT, providing automated assistance for business workflows and data queries.",
+            "New Oracle offerings will be powered by OpenAI\u2019s models, leveraging GPT technology to enhance application functionality and deliver advanced AI-driven features."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/oracle-apps-in-chatgpt"
+    },
+    {
       "id": "669a89ad8edada24bffac2699c7d45a8609885985a912b670e725687d9a0f38b",
       "image_url": null,
       "published_at": "2026-10-27T04:30:00Z",
@@ -1359,344 +1719,16 @@
         "AI Agents"
       ],
       "url": "https://arxiv.org/abs/2610.33311"
-    },
-    {
-      "id": "65a328ac4f85deaf37f7ba7e3794700f546eaf5177943293d5e102a0dd064cfe",
-      "image_url": null,
-      "published_at": "2026-10-26T17:04:57Z",
-      "source": "Netflix TechBlog",
-      "source_type": "rss",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Netflix handles ~100k daily workload failures; diagnosing requires sifting logs to identify code vs platform issues.",
-            "Pensive auto-diagnosis uses regex and Java rules to classify errors, enabling ~50% self\u2011service retries or remediations.",
-            "Despite processing 7M failures, half remain unknown, highlighting need for scalable, AI\u2011driven coverage beyond hand\u2011written rules."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Netflix runs ~100,000 data jobs daily; on peak days about 100,000 fail, requiring engineers to analyze logs and decide fixes.",
-            "Pensive auto\u2011diagnoses failures by parsing logs with regex and Java rules, giving retry or remediation advice, making ~50% of failures self\u2011service or automatic.",
-            "Still, about half of failures fall into an unknown bucket; the team needs smarter AI to expand coverage while keeping deterministic rules."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Netflix's Pensive auto-diagnosis system processes millions of failed workloads, extracting errors via regex and Java rules to guide retries or remediation.",
-            "It covers ~50% of failures automatically, but half of seven million classifications remain unknown, highlighting limited rule coverage and need for broader detection.",
-            "Pensive integrates with orchestration engines (Titus, Spark, Trino, Druid) and passes guidance to Maestro, aiming to reduce engineering time and compute waste."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Making Failure Diagnosis Reliable with Pensive AI",
-      "topics": [
-        "AI Agents",
-        "LLMs",
-        "Backend",
-        "System Design",
-        "Machine Learning",
-        "Productivity"
-      ],
-      "url": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"
-    },
-    {
-      "id": "93ced13be7b2396312f275b1901045e7d00d6a8f537c5881ef63197df502823e",
-      "image_url": null,
-      "published_at": "2026-10-26T16:01:02Z",
-      "source": "Netflix TechBlog",
-      "source_type": "rss",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Netflix launched Clips, a vertical video feed, requiring scalable solutions for vertical content across devices.",
-            "The team developed an automated multi\u2011ratio cropping system integrated into production tools to produce high\u2011quality vertical and other aspect ratios with minimal manual effort.",
-            "The system uses an intelligent virtual camera that tracks key action and composition, ensuring crops feel intentional like original shots."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Netflix created an automated system to crop horizontal videos into vertical and other ratios for mobile feeds and marketing, saving manual editing time.",
-            "The system uses a \u201cvirtual camera\u201d that tracks key action and scene composition, ensuring crops look intentional like the original shot.",
-            "This tool integrates with internal production workflows, enabling Netflix to scale vertical content for 1.2B social media followers and new Clips feature."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Developed an automated multi\u2011ratio cropping system for Netflix, producing vertical and other aspect\u2011ratio variants from 16:9 footage with minimal manual editing.",
-            "System uses a virtual camera that tracks key action and scene composition, ensuring crops feel intentional and maintain cinematic intent.",
-            "Integrated into internal production tools, it supports the new Clips vertical feed and external marketing, scaling to Netflix\u2019s 1.2B social media followers."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Multi\u2011Ratio Video Resizing for Mobile Feed and Marketing",
-      "topics": [
-        "Machine Learning",
-        "Productivity",
-        "Backend"
-      ],
-      "url": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49?source=rss----2615bd06b42e---4"
-    },
-    {
-      "id": "d00cc4039a1692280a1a8f721cdaed9840fa332a723f2b13f7a0b88aa09afbf6",
-      "image_url": null,
-      "published_at": "2026-10-26T15:02:24Z",
-      "source": "AWS News Blog",
-      "source_type": "rss",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "AWS Weekly Roundup highlights new Amazon Polly generative engine, TorchNeuron for Trainium, and additional services released on Oct 26 2026.",
-            "The author presented generative AI applications to Brazilian agribusiness leaders, covering its role across all operational stages.",
-            "Emphasis was placed on how traditional markets can integrate generative AI to enhance efficiency and innovation."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Amazon Polly now offers a generative engine, expanding text-to-speech with AI\u2011generated voices for more natural, customizable audio output.",
-            "TorchNeuron for Trainium is a new tool that speeds up machine\u2011learning training on AWS\u2019s custom chips, making AI models faster and cheaper.",
-            "The speaker highlighted how generative AI can improve every stage of Brazilian agribusiness, from planning to marketing, showing its broad industry impact."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Amazon Polly introduces a generative engine, enhancing text-to-speech with AI-driven voice synthesis, released in the October 26, 2026 AWS Weekly Roundup.",
-            "AWS unveils TorchNeuron for Trainium, a deep learning compiler that optimizes neural network training on Trainium chips, boosting performance and reducing costs.",
-            "The author discussed generative AI\u2019s role across agribusiness stages, emphasizing its impact on traditional markets and operational efficiency in Brazil."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "AWS Weekly Roundup: Amazon Polly Generative engine, TorchNeuron for Trainium, and more (October 26, 2026)",
-      "topics": [
-        "Cloud"
-      ],
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-polly-generative-engine-torchneuron-for-trainium-and-more-october-26-2026/"
-    },
-    {
-      "id": "17593d61de4e8fbb37de2227f03fd45a057b279591262a2b782c3207f392be13",
-      "image_url": null,
-      "published_at": "2026-10-26T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "InferSlice is a reference architecture enabling SLO-driven LLM inference across telco wide\u2011area networks, integrating network slicing, GPU partitioning, elastic serving, and observability.",
-            "Evaluation on the JOINER UK WAN shows tiered service differentiation, weight streaming reduces scale\u2011out time, and replication is placement\u2011insensitive but memory\u2011bound.",
-            "Parallelism experiments reveal pipeline parallelism tolerates cross\u2011site hops, while tensor parallelism and disaggregation fail beyond a single hop, highlighting network constraints."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "InferSlice is a reference design that lets telco networks run large\u2011language\u2011model inference with Service\u2011Level Objectives, avoiding central cloud limits on latency, sovereignty, and resource locality.",
-            "It combines network slicing, GPU partitioning, elastic scaling, and observability to coordinate geographically distributed compute and heterogeneous resources.",
-            "Tests on JOINER UK WAN show latency\u2011throughput trade\u2011offs; weight streaming speeds up scale\u2011out, while pipeline parallelism works across sites but tensor/disaggregation fails beyond hops."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "InferSlice is a reference architecture for SLO\u2011driven LLM inference on telco WANs, combining network slicing, GPU partitioning, elastic serving, and observability.",
-            "Evaluation on JOINER UK WAN shows tiered service differentiation, weight\u2011streaming reduces scale\u2011out time, and replication is placement\u2011insensitive but memory\u2011bound.",
-            "Pipeline parallelism tolerates near\u2011 and mid\u2011cross\u2011site hops, while tensor parallelism and prefill/decode disaggregation fail beyond a single hop."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "InferSlice: A Reference Architecture for SLO-driven LLM Inference over a Telco Wide-Area Network",
-      "topics": [
-        "LLMs",
-        "System Design",
-        "DevOps",
-        "Cloud",
-        "AI Agents"
-      ],
-      "url": "https://arxiv.org/abs/2610.32638"
-    },
-    {
-      "id": "8ae590bc78052ec06680e05d210b6d8e9e929d598e1165201e3f4b9056a71e05",
-      "image_url": null,
-      "published_at": "2026-10-26T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Introduces S\u2011SALAAD, a framework that jointly learns weights, low\u2011rank, and structured sparse components for efficient inference on edge devices.",
-            "Supports hardware\u2011compatible structured sparsity patterns and budget\u2011aware compression, enabling a single checkpoint to adapt to multiple memory budgets.",
-            "Experiments on Llama2 and Qwen3 models demonstrate improved performance\u2011memory trade\u2011offs compared to prior sparse\u2011plus\u2011low\u2011rank methods."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Large models reward scaling laws, yet their size forces cloud inference; edge devices need smaller, faster models due to limited memory and unreliable connectivity.",
-            "Sparse-plus-low-rank compression cuts parameters but can slow inference because irregular memory access and indexing overhead hurt speed.",
-            "S\u2011SALAAD learns weights, low\u2011rank, and structured sparse patterns\u2014zeros in regular blocks hardware can skip\u2014then uses compatible kernels to run checkpoint efficiently across many memory budgets."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Introduces S\u2011SALAAD, a training framework that jointly learns weights, low\u2011rank, and structured sparse components for single\u2011checkpoint elastic compression.",
-            "Supports hardware\u2011compatible sparsity patterns and budget\u2011aware compression, with custom CPU/GPU kernels that exploit learned structure for faster inference.",
-            "Evaluated on Llama2 and Qwen3 during pretraining and distillation, achieving improved Pareto trade\u2011offs between memory, speed, and accuracy."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Learning Structured Sparsity for Large Models: Bridging Model Compressibility and Efficient Inference",
-      "topics": [
-        "Backend",
-        "System Design",
-        "Machine Learning",
-        "Cloud",
-        "AI Agents"
-      ],
-      "url": "https://arxiv.org/abs/2610.31897"
-    },
-    {
-      "id": "e0f3ebb3e178873c67bfe22af679d35f1c9f17da3e6b173eef39768dbd5e8317",
-      "image_url": null,
-      "published_at": "2026-10-26T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "NeuroMAS treats multi-agent language systems as trainable neural-network-like architectures, with LLM agents as nodes and textual signals as edges, removing fixed semantic roles.",
-            "Reinforcement learning determines node communication, specialization, and coordination, making the system structure-aware but role-free, enabling scalable depth, width, connectivity, and growth.",
-            "Experiments show NeuroMAS outperforms inference-time and trained baselines; scaling is path-dependent, requiring progressive growth from smaller trained systems for larger models."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "NeuroMAS treats multi-agent language systems as trainable neural-network-like architecture, with LLM (large language model) agents as nodes and text signals as edges.",
-            "Agents are role-free but structure-aware; reinforcement learning decides how they communicate, specialize, and coordinate, moving design from fixed workflows to flexible architecture.",
-            "Experiments show better performance; training larger systems works best when grown from smaller trained ones, and modular text computation is parameter-efficient for hierarchical tasks."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "NeuroMAS models multi-agent language systems as trainable neural networks: LLM agents are nodes, textual signals are edges; but structure-aware, with RL guiding communication, specialization, coordination.",
-            "Architecture design shifts from fixed workflows to scalable depth, width, connectivity, and growth protocols, yielding parameter-efficient modular computation for hierarchically decomposable tasks.",
-            "Experiments show NeuroMAS outperforms inference-time and trained baselines; scaling is path-dependent\u2014progressive growth from smaller trained systems enables training of larger models."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning",
-      "topics": [
-        "AI Agents",
-        "LLMs",
-        "Backend",
-        "System Design",
-        "Machine Learning",
-        "Productivity"
-      ],
-      "url": "https://arxiv.org/abs/2605.16757"
-    },
-    {
-      "id": "f2c693d7443af6dcdc452af7d4640db653f44615aa0a53bb9596e3342bd2d464",
-      "image_url": null,
-      "published_at": "2026-10-26T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Microservice systems rely on anomaly detection to maintain reliability, yet current multimodal methods ignore modality-specific traits and suffer from identity-shortcut issues.",
-            "LLMMAD embeds multimodal data into a unified sequence for LLM processing, uses modality-wise reconstruction heads, and predicts future states to eliminate identity-shortcut.",
-            "Experiments on three real-world datasets demonstrate that LLMMAD outperforms existing approaches in multimodal anomaly detection for microservice systems."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Microservice systems need quick anomaly detection (finding unusual patterns); current methods ignore each data type and copy inputs, causing errors.",
-            "LLMMAD uses a Large Language Model (AI that reads language) to merge data types into one sequence, then predicts future states, keeping each type\u2019s details.",
-            "Tests on three real datasets show LLMMAD outperforms existing methods, improving reliability of cloud applications."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "LLMMAD uses LLM to embed multimodal microservice data into a unified sequence, modeling inter-modality relationships while preserving modality-specific info via reconstruction heads.",
-            "Implements prediction-driven autoregressive objective to avoid identity-shortcut, predicting future states instead of copying current inputs.",
-            "Evaluated on three real-world datasets, showing improved anomaly detection over existing multimodal methods."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Autoregressive Multimodal Anomaly Detection with Large Language Models for Microservice Systems",
-      "topics": [
-        "LLMs",
-        "Backend",
-        "System Design",
-        "Cloud",
-        "AI Agents"
-      ],
-      "url": "https://arxiv.org/abs/2610.31722"
-    },
-    {
-      "id": "07c54f2501b84418ad43d4890c66b57aed92b5175d25dee7d30321be6674c254",
-      "image_url": null,
-      "published_at": "2026-10-26T00:00:00Z",
-      "source": "Python Insider",
-      "source_type": "rss",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16, and 3.11.18 have been released.",
-            "These releases are expedited security updates.",
-            "They distrust the compromised eMudhra intermediate CA keys."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16, and 3.11.18 have been released as security updates.",
-            "These releases address a vulnerability involving compromised eMudhra intermediate CA keys.",
-            "The updates instruct systems to distrust those keys, preventing potential security breaches."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16, and 3.11.18 released as expedited security updates.",
-            "Updates revoke trust in compromised eMudhra intermediate CA keys to mitigate certificate validation risks.",
-            "Users should install these releases promptly to maintain secure SSL/TLS operations."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
-      "topics": [
-        "Python"
-      ],
-      "url": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/"
     }
   ],
-  "generated_at": "2026-11-01T14:40:13.255613Z",
+  "generated_at": "2026-11-02T17:39:44.140626Z",
   "topic_counts": {
-    "AI Agents": 29,
-    "Backend": 17,
-    "LLMs": 29,
-    "Machine Learning": 19,
-    "Other": 33,
-    "System Design": 19
+    "AI Agents": 32,
+    "LLMs": 33,
+    "Machine Learning": 21,
+    "Other": 27,
+    "Productivity": 15,
+    "System Design": 17
   },
   "topics": [
     "AI Agents",

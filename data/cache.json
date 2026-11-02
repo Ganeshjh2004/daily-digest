@@ -302,6 +302,48 @@
       ],
       "url": "https://openai.com/index/triton"
     },
+    "064956c241761010954d0f6f0b2e2bf3169aa21109c84bb574d71bbe5209a134": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-11-02T17:16:17Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Subvocal, a YC F26 startup, creates smart glasses that translate silent mouth movements into text, enabling discreet computer interaction.",
+            "The founders, former Georgia Tech CS students, built a hackathon EMG prototype, discovered limitations like sweat and electrode placement, prompting a shift in approach.",
+            "After raising a pre\u2011seed round from Afore Capital, they are pursuing improved sensing technology to replace uncomfortable EMG electrodes."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Founders Aarush and Arnav built smart glasses that let users speak silently to a computer, converting mouth movements into text at speech speed.",
+            "They first tried EMG electrodes to read facial muscle signals, but issues like sweat, interference, and discomfort made the approach impractical.",
+            "After a hackathon prototype, they raised a pre\u2011seed round from Afore Capital and decided to pursue a more viable silent\u2011speech solution."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Smart glasses decode silent speech via EMG electrodes, converting mouth movements to text at speech speed.",
+            "Prototype built in 36 hours at TreeHacks, letter\u2011level janky, inspired by MIT\u2019s AlterEgo silent\u2011speech system.",
+            "EMG issues\u2014sweat, interference, placement variability, discomfort\u2014prompted pivot after pre\u2011seed from Afore Capital."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Show HN: Subvocal \u2013 Talk to your computer without making noise",
+      "topics": [
+        "Backend",
+        "Machine Learning"
+      ],
+      "url": "https://subvocal.company/"
+    },
     "071ab93645637197f5569a5c9478c6c8afa5b1691c9e5f78d13fcb2963264902": {
       "image_url": null,
       "last_seen": "2026-10-23T05:18:06.830843Z",
@@ -854,6 +896,48 @@
       ],
       "url": "https://www.binarysecurity.no/posts/2026/10/one-root-case"
     },
+    "0e90042cc61fe00149a938625178bb1e76944fe58815fcb93acf523db040531f": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-05-18T15:12:46Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "PaddleOCR 3.5 introduces enhanced OCR capabilities for text extraction across diverse document formats.",
+            "The update supports document parsing tasks, enabling structured data extraction from scanned pages and PDFs.",
+            "A Transformers backend replaces legacy engines, offering improved accuracy and faster inference for OCR pipelines."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "PaddleOCR 3.5 is a software tool that reads text from images, helping computers understand printed or handwritten words.",
+            "It can also parse documents, meaning it extracts structured information like tables or forms from scanned pages.",
+            "The new version uses a Transformers backend, a type of AI model that learns language patterns to improve accuracy."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "PaddleOCR 3.5 introduces a Transformers-based backend for OCR and document parsing.",
+            "The new architecture enables efficient text extraction and layout analysis across documents.",
+            "Version 3.5 supports integration with transformer models for improved accuracy and flexibility."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+      "topics": [
+        "Backend",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-transformers"
+    },
     "0f01adb2acab0a67ba71c0b077a856b8d5e6ddb0aecdbfc3051cca05fba1e4d6": {
       "image_url": null,
       "last_seen": "2026-10-30T14:45:57.799349Z",
@@ -1331,6 +1415,49 @@
       ],
       "url": "https://arxiv.org/abs/2610.27078"
     },
+    "163964ef4da25ae5e8ffb58a170509d3e08aee5c605e685e16da07020c609876": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-11-02T16:45:48Z",
+      "source": "AWS News Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "GPT-6.1 Terra launched on Bedrock, expanding AWS's generative AI offerings.",
+            "AWS Step Functions can now serve as agent tools, allowing trusted workflows to be invoked without rewriting.",
+            "The roundup highlighted reach over model power, showcasing new agentic integrations."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "AWS released GPT\u20116.1 Terra on Bedrock, a new large\u2011language model that expands AI capabilities on Amazon\u2019s cloud platform.",
+            "Step Functions, which coordinates 220+ AWS services, can now be used by AI agents\u2014software that performs tasks\u2014letting teams call trusted workflows without rewriting code.",
+            "The focus of this week\u2019s releases was on \u201creach\u201d \u2013 making powerful models and tools available to more users, rather than just improving performance."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "GPT-6.1 Terra launched on Bedrock, expanding model reach and capabilities for developers.",
+            "AWS Step Functions can now serve as agent tools, enabling existing 220+ service workflows to be invoked without code rewrites.",
+            "Additional updates include new agentic features and expanded integrations across AWS services."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Cloud"
+      ],
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/"
+    },
     "17593d61de4e8fbb37de2227f03fd45a057b279591262a2b782c3207f392be13": {
       "image_url": null,
       "last_seen": "2026-10-26T14:46:02.993055Z",
@@ -1595,6 +1722,48 @@
         "Productivity"
       ],
       "url": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"
+    },
+    "1e3ebf94e41ebe19793bfa16d9a1ceac171abfb39683d16886169781f84081b8": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-10-27T15:00:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Retell leverages OpenAI models to support 100 million monthly calls.",
+            "GPT-6 Astra achieves top performance on Retell\u2019s voice agent benchmark.",
+            "Codex contributes to a $1.6M annual revenue run rate per employee."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Retell uses OpenAI models to power 100 million monthly calls.",
+            "GPT-6 Astra is a new model that outperforms Retell\u2019s voice agent tests.",
+            "Codex, an OpenAI code\u2011generation tool, helps Retell reach $1.6 million annual revenue per employee."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Retell leverages OpenAI's GPT-6 Astra to achieve top performance on its voice agent benchmark, supporting 100M monthly calls.",
+            "Codex integration drives revenue, enabling a $1.6M annual run rate per employee for the company.",
+            "The combination of GPT-6 Astra and Codex underpins Retell\u2019s scalable voice AI platform, powering millions of interactions daily."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Retell uses OpenAI models to help power 100M monthly calls",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/retell-ai"
     },
     "21d667d4b44d480b6e06f5ac377cab1a4ecedc51d6b892c16abbfcb953a7518e": {
       "image_url": null,
@@ -2755,6 +2924,50 @@
       ],
       "url": "https://blog.python.org/2026/06/mitigated-api-bypass-for-download-metadata-python-dot-org/"
     },
+    "3e8a8aa6133203ad0272a68b6ba234b137d61e40b6918cd0dde479e511d07cc0": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-11-02T17:05:25Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Momentic builds autonomous QA agents that plan, explore, and bug\u2011bash controls and user flows across web, iOS, Android, and soon desktop apps.",
+            "Founders Wei\u2011Wei and Jeff, ex\u2011engineers from Robinhood, Retool, WeWork, and Qualtrics, created Momentic after struggling with Playwright, Selenium, and LLM test generation.",
+            "Their goal is to automate tedious software testing, reduce maintenance of hard\u2011coded tests, and improve bug detection as coding\u2011agent adoption grows."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Momentic creates QA agents that autonomously plan, explore, and bug\u2011bash controls and user flows in web, iOS, Android, and soon desktop apps to catch bugs.",
+            "Founders Wei\u2011Wei and Jeff, former engineers at Robinhood, Retool, WeWork, and Qualtrics, built Momentic to replace painful manual testing tools like Playwright and Selenium.",
+            "They use large language models (LLMs) to generate tests, but LLMs often create useless tests and lack visual understanding, prompting a search for better automation."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Momentic: QA agents autonomously plan, explore, bug\u2011bash controls and user flows across web, iOS, Android, soon desktop.",
+            "Built by ex\u2011Robinhood, Retool, WeWork, Qualtrics engineers, it tackles Playwright/Selenium hardcoding and LLM test\u2011generation pitfalls.",
+            "On DeepSWE v1.1, Sonnet 5.5 achieved 66.2% pass when banned from writing tests, versus 65.3% when allowed."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Launch HN: Momentic (YC W24) \u2013 Agents that catch bugs by using your app",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Machine Learning",
+        "Productivity"
+      ],
+      "url": "https://momentic.ai/"
+    },
     "3ed693bf52dd2dcbb855a489dded6ac1af22cfdb0a080428eaffe850732f24d3": {
       "image_url": null,
       "last_seen": "2026-10-23T05:18:06.830843Z",
@@ -3450,7 +3663,7 @@
     },
     "4c9c2f788cfedfab4c17904623c5e66d71c947f4b3a955a86d2473c1295ef637": {
       "image_url": null,
-      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "last_seen": "2026-11-02T17:39:44.140626Z",
       "published_at": "2018-01-18T08:00:00Z",
       "source": "OpenAI News",
       "source_type": "rss",
@@ -3959,6 +4172,48 @@
         "DevOps"
       ],
       "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html"
+    },
+    "54b58833c71340c0c55830e69a1ce3c14026ece267581f1024e541e2c4bfb8ab": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-05-25T00:00:00Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Clarify the meaning of \"harness\" when referring to AI capabilities, ensuring it conveys control without implying exploitation.",
+            "Define \"scaffold\" as a supportive framework that guides AI development, emphasizing modularity and iterative improvement.",
+            "Establish precise terminology for \"AI agent\" to distinguish autonomous entities from scripted programs, aiding transparency and accountability."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Harness: a tool or method to control or guide AI agents, ensuring they stay on task and safe.",
+            "Scaffold: a supportive framework that helps build AI systems step\u2011by\u2011step, like a learning scaffold for humans.",
+            "AI agent: an autonomous software that perceives, decides, and acts, often needing clear terms for reliable use."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Clarify 'harness' as a framework to orchestrate AI agents, ensuring modularity and control.",
+            "Define 'scaffold' as the underlying structure that supports agent development and deployment.",
+            "Emphasize precise terminology for AI agents to avoid ambiguity in design, implementation, and governance."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Harness, Scaffold, and the AI Agent Terms Worth Getting Right",
+      "topics": [
+        "AI Agents",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/agent-glossary"
     },
     "5543eae6f599212338d1b8c2fcea8b3fcf54ce701c1bca98ff47db9b0ae6bb49": {
       "image_url": null,
@@ -5199,7 +5454,7 @@
     },
     "689d78c6e007ab8e2c4f1996bb4d798c0801548871029acd469c087e5a6afc90": {
       "image_url": null,
-      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "last_seen": "2026-11-02T17:39:44.140626Z",
       "published_at": "2026-09-22T00:00:00Z",
       "source": "Hugging Face Blog",
       "source_type": "rss",
@@ -6178,6 +6433,48 @@
         "Productivity"
       ],
       "url": "https://kubernetes.io/blog/2026/06/25/visual-context-volcano-headlamp-plugin/"
+    },
+    "7c1a813822f725a1a1e06e0013240f316fcd3e2c140639db42a6897d41574875": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-05-11T23:18:26Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "AWS offers a suite of services\u2014such as SageMaker, EC2, and EFS\u2014that serve as foundational building blocks for training large-scale foundation models.",
+            "Key components include managed GPU instances, scalable data storage, automated data pipelines, and model monitoring tools to streamline training workflows.",
+            "For inference, AWS provides deployment options such as SageMaker endpoints, Lambda, and edge devices, enabling low\u2011latency, scalable model serving."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "AWS provides scalable compute (EC2, SageMaker) and storage (S3) to train large foundation models, which are AI systems trained on diverse data.",
+            "Building blocks include data ingestion pipelines, model training jobs, hyperparameter tuning, and model registry, enabling teams to manage model lifecycle efficiently.",
+            "For inference, AWS offers managed endpoints, edge deployment, and real\u2011time scaling, allowing models to serve predictions with low latency and high availability."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "AWS provides modular building blocks for foundation model training.",
+            "These blocks support scalable compute and data handling for large models.",
+            "Inference on AWS uses the same building blocks for efficient deployment."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Building Blocks for Foundation Model Training and Inference on AWS",
+      "topics": [
+        "Machine Learning",
+        "Cloud"
+      ],
+      "url": "https://huggingface.co/blog/amazon/foundation-model-building-blocks"
     },
     "7d91065606633e7143b40a32ec7668e3e2f52e111273cf6b2433a802020fcadd": {
       "image_url": null,
@@ -8627,6 +8924,50 @@
       ],
       "url": "https://arxiv.org/abs/2610.27889"
     },
+    "badcddece32c5b3e2e2bb497d4858efd72e2d0c4dd2625d549b8ea6619a972e8": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "LLM-based visit preparation agent guided patients before appointments, gathering context, setting expectations, and generating prioritized questions.",
+            "In a randomized study of 802 adults, the agent achieved 16.6% higher comprehensive preparation and 8.5% higher context alignment than control.",
+            "Patient surveys reported 16.8% greater visit preparedness, 14.3% higher confidence in questions, and improved safety and appropriateness across all arms."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Study tested an AI chatbot that helps patients prepare for doctor visits by collecting medical info, setting expectations, and creating a question list.",
+            "In a randomized trial with 802 U.S. adults, the AI tool improved preparation by 16.6% and patient confidence by 14.3% compared to a basic chatbot.",
+            "The AI maintained safety and appropriateness, with 98.9% of sessions matching patients\u2019 health context, showing it can reliably support visit readiness."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "LLM\u2011based visit prep agent (standard/concise) collected clinical context, set expectations, generated prioritized questions and summary, outperforming control in 866 Google Health app sessions.",
+            "Clinician reviews: agent achieved 16.6% higher comprehensive prep (67.2% vs 50.6%) and 8.5% higher context alignment (98.9% vs 90.4%).",
+            "Patient surveys: 16.8% higher preparedness, 14.3% higher confidence in questions, with 12% higher overall readiness, while maintaining medical safety and appropriateness."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "A prospective randomized study of patient-centered AI for clinical visit preparation",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Productivity",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.41437"
+    },
     "bb4559fb85eefb33bf8c647bf4090b091cfa219bc52bf11e47329110c115c5b3": {
       "image_url": null,
       "last_seen": "2026-10-27T13:51:49.611060Z",
@@ -8801,7 +9142,7 @@
     },
     "bd2a7f12ec033efae496309323fbceb5a04f5cd0ef5d7e044fd5193346817f56": {
       "image_url": null,
-      "last_seen": "2026-11-01T14:40:13.255613Z",
+      "last_seen": "2026-11-02T17:39:44.140626Z",
       "published_at": "2020-01-23T08:00:00Z",
       "source": "OpenAI News",
       "source_type": "rss",
@@ -9046,6 +9387,48 @@
         "LLMs"
       ],
       "url": "https://openai.com/index/mle-bench"
+    },
+    "c417f8e3d39d0b893c07541bfe85fce19056b39882f88193551609651d5af4ff": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-10-27T07:00:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "OpenAI and Oracle are expanding their partnership to integrate business applications into ChatGPT.",
+            "The collaboration will embed AI agents within ChatGPT, enhancing user interaction with enterprise tools.",
+            "Oracle will leverage this integration to launch new offerings powered by OpenAI\u2019s technology."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "OpenAI and Oracle expand their partnership to integrate more services.",
+            "ChatGPT will host business applications and AI agents from Oracle.",
+            "The collaboration powers new Oracle products and enhances AI capabilities."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "OpenAI and Oracle expand partnership to integrate Oracle business applications into ChatGPT, enabling users to access enterprise tools directly within the chat interface.",
+            "The collaboration introduces AI agents that can interact with Oracle services inside ChatGPT, providing automated assistance for business workflows and data queries.",
+            "New Oracle offerings will be powered by OpenAI\u2019s models, leveraging GPT technology to enhance application functionality and deliver advanced AI-driven features."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/oracle-apps-in-chatgpt"
     },
     "c591060be429e94d25921753c38adbbd40ede9764c4aa718c41cea9b5c224cb4": {
       "image_url": null,
@@ -10248,6 +10631,46 @@
       ],
       "url": "https://huggingface.co/blog/muse-glimmer"
     },
+    "e04acf25e83a1c9dfc237bb0de6bf694c783e3cdc551f1d23a14c73fbaa3530c": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Study compares centralized, consensus, and independent LLM teams in perimeter defense simulation, measuring breach rates under varied network conditions.",
+            "Consensus team achieved lowest breach rate (15%), while central commander and independent agents had 32% and 29% respectively; limited radio range increased commander breaches.",
+            "Adding a one\u2011sentence forewarning in prompts reduced misidentification of disguised intruders from ~60% to 0\u201125%, highlighting prompt design impact."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [],
+          "model": "openai/gpt-oss-20b",
+          "status": "failed"
+        },
+        "technical": {
+          "bullets": [
+            "Auction-based consensus team achieved 15% breach rate, beating central commander (32%) and independent agents (29%) across five network conditions; limited radio range only affected commander.",
+            "LLM authority raised breaches by 38 points; intruders disguised as taxidermy bird drones misidentified 59\u201161% of the time, dropping to 0\u201125% with a forewarning prompt.",
+            "Dedicated external conflict resolution protocol in the LLM team yielded the fewest breaches; code available at https://github.com/the-kas-lab/consensus-within-competition-between."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Consensus Within, Competition Between: Decentralized LLM Teams for Perimeter Defense",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "System Design",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.41044"
+    },
     "e0f3ebb3e178873c67bfe22af679d35f1c9f17da3e6b173eef39768dbd5e8317": {
       "image_url": null,
       "last_seen": "2026-10-26T14:46:02.993055Z",
@@ -10683,6 +11106,52 @@
         "Cloud"
       ],
       "url": "https://aws.amazon.com/blogs/aws/introducing-enhanced-custom-event-buses-in-amazon-eventbridge-for-enterprise-scale-event-driven-applications/"
+    },
+    "e57b899ea5daf33b14646a150a216795837881e2aa3ef9c03d905100cc2f6ea7": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Introduces a Google Cloud Dataflow system that co\u2011designs autoscaling and prefix\u2011aware batching for hybrid streaming ML workloads.",
+            "Achieves 1.5\u20132\u00d7 higher throughput for LLM inference while keeping latency comparable to existing pipelines.",
+            "Reduces peak resource usage by up to 75% and tail latency by 84% versus current streaming data processing systems."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Streaming data analytics lets businesses spot opportunities and risks quickly by analyzing data in real time.",
+            "Current streaming systems move data well but struggle with GPU\u2011heavy tasks like large language model inference.",
+            "A new Google Cloud Dataflow design uses autoscaling, mixed\u2011hardware workers, and prefix\u2011aware batching to boost throughput 1.5\u20112\u00d7, cut latency, and save up to 75% resources."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Google Cloud Dataflow system for hybrid streaming ML, featuring co\u2011designed autoscaling on heterogeneous worker pools and prefix\u2011aware batching.",
+            "Achieves 1.5\u00d7\u20132\u00d7 higher throughput for LLM inference while keeping latency comparable to baseline pipelines.",
+            "Yields up to 75% peak resource savings and 84% lower peak tail latency versus existing streaming data processing systems."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Accelerated Dataflow: scaling inference in streaming data analytics with efficiency",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Backend",
+        "System Design",
+        "Machine Learning",
+        "Cloud"
+      ],
+      "url": "https://arxiv.org/abs/2610.22731"
     },
     "e5d87b51d49b9e4da356b3af6a4e68906ca95ee6699797512e42160904369fc2": {
       "image_url": null,
@@ -11481,6 +11950,50 @@
         "DevOps"
       ],
       "url": "https://kubernetes.io/blog/2026/05/20/etcd-370-beta/"
+    },
+    "f57015a62944f2b5d1663c5157d6e7b34ff7ea01a1e8e5b546fdd7d0cd7c95ef": {
+      "image_url": null,
+      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Apriel Voice 27B Preview is an open speech-language model that integrates speech, reasoning, and tool use within a shared backbone, supporting text and image inputs.",
+            "The model, based on post-trained Gemma 4 26B-A4B, processes speech directly, generating responses and tool calls without a dialogue model, trained via a two-stage procedure.",
+            "It achieves performance: 98.90 on Big Bench Audio, 81.13 on Speech-BFCL, 65.51% task success on \u03c4-Voice, with 1.91s latency, and is deployed on a platform."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Apriel Voice 27B Preview is an open speech-language model that can listen, understand context, and use tools, built on the Gemma 4 26B-A4B checkpoint.",
+            "It learns speech in two stages: first it learns to hear, then it fine\u2011tunes reasoning and tool calls using data, text replay, and loss tricks.",
+            "The model scores high on audio benchmarks (\u224899/81), runs in ~2 s, and is deployed on a custom platform for real\u2011time voice interaction."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Apriel Voice 27B Preview: open speech\u2011language model built on Gemma 4 26B\u2011A4B, unifying speech, text, image modalities with a shared reasoning backbone.",
+            "Two\u2011stage training: stage 1 establishes speech interface; stage 2 jointly fine\u2011tunes projector/backbone via supervised fine\u2011tuning, text replay, cross\u2011entropy and forward KL supervision.",
+            "Achieves 98.90 Big Bench Audio, 81.13 Speech\u2011BFCL, 65.51% \u03c4\u2011Voice success, 1.91 s latency, 51.27% EVA accuracy, 74.13% experience pass@1; deployed on custom serving platform."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Apriel Voice 27B Preview: An Open Model for Speech, Reasoning, and Tool Use",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "System Design",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.40738"
     },
     "f57eff9c23a4454b476bbb268bd95c2d23fd7e230b5d7db7db7e5bb00c25353b": {
       "image_url": null,
