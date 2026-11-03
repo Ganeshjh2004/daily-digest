@@ -1458,6 +1458,51 @@
       ],
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/"
     },
+    "16e6a73aa3de794aedd9e279f8f5dc2434e89b849f7223277098ea451b3e429a": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv cs.AI",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Introduces ReX-GG, a lightweight LLM ensemble pipeline for relation extraction and graph generation, using JSON outputs and peer-review ranking to reduce hallucinations.",
+            "Applied to English popular science articles, extracting four relation types (strong causation, weak causation, contrastive, compositional) and producing color\u2011coded HTML causal graphs.",
+            "Evaluated via anonymous user study, achieving 0.778 perceived accuracy versus human gold standard; framework is modular, API\u2011friendly, open\u2011licensed for reproducibility."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Current LLM ensembles are heavy, rely on token analysis, risk hallucination, and can fail at pipeline stages.",
+            "ReX\u2011GG offers a lightweight, customizable ensemble that outputs JSON, uses peer\u2011review ranking, and reduces hallucination and single\u2011model failures.",
+            "It was tested on extracting four relation types from science articles, producing color\u2011coded HTML graphs, and users rated 0.778 accuracy versus a gold standard."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Lightweight ensemble pipeline (ReX\u2011GG) coordinates multiple LLMs, outputs JSON, uses anonymous peer\u2011review ranking to curb hallucinations and single\u2011model failures.",
+            "Applied to English science articles, extracts four relation types (strong/weak causation, contrastive, compositional), canonises nodes, and renders interactive colour\u2011coded HTML causal graphs.",
+            "User study shows 0.778 perceived accuracy vs. human gold standard; modular design supports API or in\u2011house LLM deployment, released open\u2011source for reproducibility."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "ReX-GG: a LLM Ensemble Pipeline for Relation-extraction and Graph Generation",
+      "topics": [
+        "LLMs",
+        "Backend",
+        "System Design",
+        "Productivity",
+        "AI Agents"
+      ],
+      "url": "https://arxiv.org/abs/2610.41901"
+    },
     "17593d61de4e8fbb37de2227f03fd45a057b279591262a2b782c3207f392be13": {
       "image_url": null,
       "last_seen": "2026-10-26T14:46:02.993055Z",
@@ -2112,6 +2157,92 @@
       ],
       "url": "https://netflixtechblog.com/datajunction-as-netflixs-answer-to-the-missing-piece-of-the-modern-data-stack-92af926b40a5?source=rss----2615bd06b42e---4"
     },
+    "277870ffc8d71544c0465c137654062f6f2bf7e7d7a1ec8af9071c966d86edc3": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-02T15:30:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "OpenAI scaled Git by creating Pando, a backend that supports large-scale development.",
+            "Pando remains Git-compatible, enabling existing workflows while handling massive data.",
+            "The system supports Codex\u2019s extensive code generation, ensuring efficient version control at scale."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "OpenAI needed a way to manage huge codebases, so they created Pando, a system that works like Git but can handle far more data.",
+            "Pando is Git\u2011compatible, meaning developers can use familiar commands while the backend stores and processes code at a scale Codex requires.",
+            "This design lets OpenAI\u2019s large language models train on diverse code, improving AI coding tools without slowing down everyday development workflows."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "OpenAI scaled Git by creating Pando, a backend that mirrors Git semantics while handling massive codebases.",
+            "Pando supports full Git compatibility, enabling existing tools and workflows to operate without modification.",
+            "Designed to support Codex\u2019s large\u2011scale development, Pando handles millions of commits and concurrent users efficiently."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Scaling Git at OpenAI",
+      "topics": [
+        "Backend",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/scaling-git-at-openai"
+    },
+    "28b6826b8529de1ad133514443d8a814b2d76fa7db03197dcb1b1f103a0494de": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-03T05:00:00Z",
+      "source": "arXiv cs.AI",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "WeFair introduces a fidelity\u2011aware human\u2011feedback curriculum for short\u2011video query rewriting, mitigating intent drift by balancing context, preference, and verification stages.",
+            "The system first mines real user queries and reformulations, then applies supervised fine\u2011tuning from context\u2011to\u2011query learning to reasoning and direct prediction.",
+            "Subsequent stages use preference optimization on consumption feedback and policy optimization that rewards exact agreement with target reformulations to constrain intent drift."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "WeFair improves short\u2011video search by rewriting ambiguous user queries into concise, personalized versions while keeping latency low.",
+            "It uses a three\u2011stage human\u2011feedback system\u2014demonstration, preference, verification\u2014to align models with users\u2019 true needs and avoid drifting toward engaging content.",
+            "The method trains with a curriculum: first large\u2011scale context learning, then preference learning from consumption, finally policy checks that the rewritten query matches the target."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "WeFair introduces a fidelity\u2011aware curriculum for short\u2011video query rewriting, progressing from demonstration to preference to verification stages to preserve user intent under latency constraints.",
+            "The demonstration stage uses supervised fine\u2011tuning from large\u2011scale context\u2011to\u2011query learning to direct prediction on mined user reformulations and preservation targets.",
+            "Preference optimization learns relative preferences from subsequent consumption feedback, while verification employs group relative policy optimization to reward exact agreement, mitigating intent drift."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "WeFair: Fidelity-Aware Alignment from Human Feedback for Personalized Query Rewriting in Short-Video Search",
+      "topics": [
+        "LLMs",
+        "System Design",
+        "Machine Learning",
+        "AI Agents"
+      ],
+      "url": "https://arxiv.org/abs/2610.16927"
+    },
     "2a6999bc8c1adf455891133b8cc8cc1fb3cec0363c9cb7316e2ebbb02bc39163": {
       "image_url": null,
       "last_seen": "2026-10-21T13:25:33.193295Z",
@@ -2497,6 +2628,51 @@
       ],
       "url": "https://huggingface.co/blog/ServiceNow/mosaicleaks"
     },
+    "302a957140f0715792b6425ed35d01df121a617ac7cfaf6d2212f6cd62b3007a": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv cs.AI",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Test\u2011time scaling (TTS) improves agent performance by sampling multiple trajectories, but parallel execution is impractical in shared, persistent environments.",
+            "Agentic World Modeling (AWM) reframes next\u2011observation prediction as a multi\u2011turn evidence\u2011acquisition task, querying the real environment via safe read\u2011only interfaces.",
+            "Integrated with TTS, AWM enables parallel exploration on a single shared environment, outperforming single\u2011shot and trained world\u2011model baselines by 40% and 12% respectively."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "TTS lets language\u2011model agents test many action paths, but real systems can\u2019t run all at once due to shared workspaces and irreversible actions.",
+            "AWM replaces one\u2011shot simulations with step\u2011by\u2011step evidence gathering: the agent safely queries the real environment, reasons, and constructs the next observation without altering shared state.",
+            "On \u03c4\u2011bench, AppWorld, and OfficeBench, AWM beats single\u2011shot simulation by ~40% and trained world\u2011model baselines by ~12%, showing interactive, read\u2011grounded simulation is safer and better."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Agentic World Modeling (AWM) reframes next-observation prediction as a multi-turn evidence-acquisition task, querying real environments via safe read-only interfaces.",
+            "AWM constructs resulting observations through executable computation without mutating shared state, enabling parallel trajectory exploration over a single shared environment.",
+            "On \u03c4-bench, AppWorld, and OfficeBench, AWM outperforms single-shot simulation by 40.07% and trained world-model baseline by 12.36% on average."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Agentic World Modeling for Agent Test-time Scaling without Environment Replica",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Backend",
+        "DevOps",
+        "Cloud"
+      ],
+      "url": "https://arxiv.org/abs/2610.40927"
+    },
     "34530008bba44b6a710617e7107e899ce15dcff2cb5eaa6141e856c2c75c6bc2": {
       "image_url": null,
       "last_seen": "2026-10-30T14:45:57.799349Z",
@@ -2666,6 +2842,48 @@
         "Machine Learning"
       ],
       "url": "https://huggingface.co/blog/gpt-oss-on-intel-xeon"
+    },
+    "39c0a1c4f9c261951c25f3b0315c7eb663ea7df6f273d77b83587961b5210ab6": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-04-28T15:58:57Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "NVIDIA launches Nemotron 3 Nano Omni, a compact model delivering long\u2011context multimodal intelligence.",
+            "Designed for document, audio, and video agents, it processes extended sequences across text, sound, and visual data.",
+            "The model aims to enhance AI applications requiring comprehensive context understanding in multimodal environments."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "New NVIDIA model called Nemotron 3 Nano Omni.",
+            "Designed for long-context multimodal intelligence, meaning it can process large amounts of text and multiple media types.",
+            "Intended for document, audio, and video agents, enabling advanced AI tasks across these formats."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "NVIDIA Nemotron 3 Nano Omni \u2013 a compact multimodal LLM that processes documents, audio, and video with extended context windows.",
+            "Supports long\u2011context reasoning, enabling agents to analyze entire documents or multi\u2011minute audio/video streams without truncation.",
+            "Designed for lightweight deployment, Nano Omni offers high\u2011performance inference on edge devices while maintaining NVIDIA\u2019s advanced transformer architecture."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents",
+      "topics": [
+        "AI Agents",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence"
     },
     "39c5077316a13a3cc735981767248ae82cc9b3f6cec2c5d4127b82f5610411f6": {
       "image_url": null,
@@ -2839,6 +3057,48 @@
       ],
       "url": "https://huggingface.co/blog/native-speed-vllm-transformers-backend"
     },
+    "3d462a37e82b391b5a31a6414b9aefff4d08d7df346e5dc56afcbbe115b049f4": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-04-24T00:00:00Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "DeepSeek\u2011V4 offers a million\u2011token context window for language models.",
+            "The extended context enables agents to process and reason over longer passages.",
+            "It improves practical usability for agent\u2011based applications."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "DeepSeek\u2011V4 is an AI model that can read and understand up to one million tokens of text in a single context.",
+            "Its huge context lets software agents\u2014programs that act autonomously\u2014handle more information without losing track.",
+            "This makes the model more practical for real\u2011world tasks such as long documents or continuous conversations."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "DeepSeek\u2011V4 supports a million\u2011token context window.",
+            "It\u2019s engineered for practical use by autonomous agents.",
+            "Version V4 marks a significant upgrade over prior releases."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "DeepSeek-V4: a million-token context that agents can actually use",
+      "topics": [
+        "AI Agents",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/deepseekv4"
+    },
     "3d99cf87d464b7af5461cdf1dc29e5bd6c5c008df9a0bfc30a0f3b0c56ddb179": {
       "image_url": null,
       "last_seen": "2026-10-20T13:13:12.391645Z",
@@ -2923,6 +3183,47 @@
         "Backend"
       ],
       "url": "https://blog.python.org/2026/06/mitigated-api-bypass-for-download-metadata-python-dot-org/"
+    },
+    "3e4cd1e3871dc6c4ca350785836e987a02249c1fce0d6c2c14266d1b5697c950": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-01T21:36:00Z",
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "GitHub\u2019s 14th annual Game Off game jam returns this November, inviting developers to create games over a month-long period.",
+            "The theme for 2026 is SHIFT, encouraging ideas like changing gears, swapping perspectives, bending reality, or pressing a key.",
+            "Participants can explore creative interpretations of SHIFT, with the event highlighted on The GitHub Blog."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "GitHub\u2019s 14th annual Game Off game jam returns this November, inviting developers to create games in a month-long competition.",
+            "The theme SHIFT encourages games that change gears, swap perspectives, bend reality, or simply press a key to alter gameplay.",
+            "Participants must build a playable game inspired by SHIFT within the month, showcasing creativity and technical skill."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "GitHub\u2019s 14th annual Game Off returns November, a month-long game jam encouraging developers to create games around the theme SHIFT.",
+            "Participants are invited to explore mechanics like changing gears, swapping perspectives, bending reality, or triggering actions via a single key press.",
+            "The event promotes creative experimentation, with emphasis on innovative gameplay concepts tied to the SHIFT theme."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Game Off 2026: The theme is SHIFT",
+      "topics": [
+        "Productivity"
+      ],
+      "url": "https://github.blog/open-source/gaming/game-off-2026-the-theme-is-shift/"
     },
     "3e8a8aa6133203ad0272a68b6ba234b137d61e40b6918cd0dde479e511d07cc0": {
       "image_url": null,
@@ -3661,9 +3962,50 @@
       ],
       "url": "https://kubernetes.io/blog/2026/05/13/kubernetes-v1-36-advancing-workload-aware-scheduling/"
     },
+    "4c20a27ee0eed34e4480b8898204bb2511fea643fdd68eb11ccd4369ffad7b4f": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-02T16:25:26Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Interactive 3D voxel map of Warsaw city centre, inspired by Minecraft and MagicaVoxel, allowing date/time/weather changes and pedestrian control.",
+            "Built from open datasets: OpenStreetMap, GUGiK/Geoportal LiDAR, aerial imagery, and Warsaw tree database for seasonal foliage.",
+            "Open-source project on GitHub, works best on desktop, mobile support, initial load may be slow, invites reuse."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Interactive 3D voxel map of Warsaw's city centre, inspired by Minecraft and MagicaVoxel, lets users change date, time, weather, and explore streets.",
+            "Users can click pedestrians to control them, a nod to Dungeon Keeper; works best on desktop, mobile support added, initial load may be slow.",
+            "Built from open datasets: OpenStreetMap for streets, GUGiK LiDAR for building heights and trees, city tree database for species, all open-source on GitHub."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Voxel-based interactive 3D map of Warsaw\u2019s city centre, inspired by Minecraft and MagicaVoxel, with date, time, weather controls and pedestrian interaction.",
+            "Built from OpenStreetMap, GUGiK LiDAR, aerial imagery, and Warsaw tree database, providing accurate building heights, colours, and seasonal foliage.",
+            "Open-source on GitHub (stared/warsaw-vibe-voxel); best on desktop, mobile\u2011friendly, but initial load can be slow."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Show HN: Warsaw in voxels \u2013 An interactive 3D map of the city centre",
+      "topics": [
+        "Backend"
+      ],
+      "url": "https://p.migdal.pl/warsaw-vibe-voxel/"
+    },
     "4c9c2f788cfedfab4c17904623c5e66d71c947f4b3a955a86d2473c1295ef637": {
       "image_url": null,
-      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "last_seen": "2026-11-03T15:41:50.557960Z",
       "published_at": "2018-01-18T08:00:00Z",
       "source": "OpenAI News",
       "source_type": "rss",
@@ -5454,7 +5796,7 @@
     },
     "689d78c6e007ab8e2c4f1996bb4d798c0801548871029acd469c087e5a6afc90": {
       "image_url": null,
-      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "last_seen": "2026-11-03T15:41:50.557960Z",
       "published_at": "2026-09-22T00:00:00Z",
       "source": "Hugging Face Blog",
       "source_type": "rss",
@@ -6519,6 +6861,48 @@
         "Cloud"
       ],
       "url": "https://arxiv.org/abs/2610.27155"
+    },
+    "7d972df501d01ba1f64ace9f515a56fb23b6429c84e2c13cce6a1dfa0631bf43": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-10-26T13:45:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "CodeRabbit integrates GPT-6.1 Sol to scan complex codebases for security vulnerabilities.",
+            "The GPT-6.1 Sol agent generates findings and suggested fixes for developers to review.",
+            "This integration enhances CodeRabbit\u2019s ability to identify and address security risks efficiently."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "CodeRabbit uses GPT\u20116.1 Sol to scan complex codebases for security risks.",
+            "The tool flags vulnerabilities and proposes fixes for developers to apply.",
+            "Developers review the findings and suggested fixes with the security agent."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "GPT-6.1 Sol integrated into CodeRabbit to scan complex codebases for security risks.",
+            "Security agent reviews findings and proposes fixes, aiding developers in remediation.",
+            "The solution enhances security posture across intricate codebases by automating risk detection and fix suggestions."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+      "topics": [
+        "AI Agents",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security"
     },
     "7e4bda609cfe4368df86a8ce871de1ad100fe5317bc219aa9200da2096ade6e0": {
       "image_url": null,
@@ -8664,6 +9048,48 @@
       ],
       "url": "https://openai.com/index/unrolling-the-codex-agent-loop"
     },
+    "aef8afa7768165e1cc8666fdc5bfc89ed3f8e14aae92dbc820425a07f5dbc7ab": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-04-21T10:09:58Z",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "QIMMA is a leaderboard for Arabic language models prioritizing quality.",
+            "It evaluates models on Arabic tasks and benchmarks.",
+            "The platform encourages development of high-quality Arabic LLMs."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "QIMMA, meaning 'summit', is a leaderboard that ranks Arabic language models based on how well they perform.",
+            "It uses quality metrics, such as accuracy and fluency, to compare models on Arabic tasks.",
+            "The goal is to encourage developers to build better Arabic AI by providing clear, objective rankings."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "QIMMA (\u0642\u0650\u0645\u0651\u0629) introduces a quality-first leaderboard for Arabic language models, ranking systems by performance on Arabic benchmarks.",
+            "The platform aggregates results from multiple Arabic LLMs, providing transparent metrics and comparative scores across tasks such as translation, summarization, and QA.",
+            "QIMMA supports versioning and continuous updates, allowing researchers to track improvements and benchmark new Arabic LLM releases over time."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "QIMMA \u0642\u0650\u0645\u0651\u0629 \u26f0: A Quality-First Arabic LLM Leaderboard",
+      "topics": [
+        "LLMs",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/tiiuae/qimma-arabic-leaderboard"
+    },
     "afa8c33f8eb7996a39419deadd5b14c638139f7bae71a907c422a5531afc3651": {
       "image_url": null,
       "last_seen": "2026-10-24T12:59:25.109510Z",
@@ -8705,6 +9131,48 @@
         "Machine Learning"
       ],
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source"
+    },
+    "b00f3c61979d2dea4922d18a9b712fc6f1c29b983a9b8149920f2091a4b92746": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-02T17:16:17Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Subvocal Company (YC F26) develops smart glasses that decode silent mouth movements into text, enabling noise\u2011free computer interaction at speech speed.",
+            "The team, former Georgia Tech CS students, built a prototype using EMG electrodes in 36 hours at TreeHacks, achieving letter\u2011level accuracy.",
+            "Demonstrated in a YC video, the system works even without lip movement, capturing internal speech signals for discreet, real\u2011time text output."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Smart glasses let users speak silently; mouth movements or even internal speech are captured and converted to text at normal speaking speed.",
+            "The founders, former Georgia Tech CS students, built a prototype using EMG electrodes on the face, achieving letter\u2011level recognition in a 36\u2011hour hackathon.",
+            "They emphasize privacy and convenience: the system works without opening the mouth, making it suitable for quiet or public environments."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Smart glasses use RF sensing inside the mouth to decode silent speech into text at speech speed, even without lip movement.",
+            "The system can be fine\u2011tuned for \u201cinternal speech\u201d (closed\u2011mouth mouthing) and was demonstrated by a YC founder in a YouTube video.",
+            "The founders, former Georgia Tech CS students, prototyped the idea with EMG electrodes in 36 hours, achieving letter\u2011level decoding."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Show HN: Subvocal \u2013 Talk to your computer without making noise",
+      "topics": [
+        "Backend",
+        "Machine Learning"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50340088"
     },
     "b10315ba5afa279f6f4a19505a533f5483d32ad29bfbffc93e4a69039be6558f": {
       "image_url": null,
@@ -8748,6 +9216,50 @@
         "Backend"
       ],
       "url": "https://netflixtechblog.com/the-lifecycle-of-llm-as-a-judge-building-aligning-and-monitoring-at-scale-c95bd8283508?source=rss----2615bd06b42e---4"
+    },
+    "b15b0c24f0783ade1b2a1f634b4d84772e1523464ed59000e99c9aec8c93a13e": {
+      "image_url": null,
+      "last_seen": "2026-11-03T15:41:50.557960Z",
+      "published_at": "2026-11-03T05:00:00Z",
+      "source": "arXiv cs.AI",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Universal controller aims to handle any robot morphology, improving computational and data efficiency.",
+            "Uses contextual info and modular structure in deep RL agents; transformer-based architecture with shared modular recurrence to recover partially available features.",
+            "Demonstrated substantial zero\u2011shot generalization on unseen MuJoCo robots across four environments, improving performance on varied dynamics, kinematics, and topologies."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Universal robot controller uses contextual info about robot properties to adapt to many shapes.",
+            "A transformer architecture with shared modular recurrence lets the agent recover missing context through interactions, improving control across different robot designs.",
+            "Tested on many MuJoCo robots, the method shows large gains in zero\u2011shot generalization to unseen dynamics, kinematics, and topologies in four environments."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Transformer-based architecture with shared modular recurrence for universal morphology control, leveraging partial contextual features recovered via modular interactions.",
+            "Evaluated on MuJoCo robots, achieving substantial zero\u2011shot generalization across unseen dynamics, kinematics, and topologies.",
+            "Demonstrated in four distinct environments, improving computational and data efficiency for multi\u2011robot control."
+          ],
+          "model": "openai/gpt-oss-20b",
+          "status": "ok"
+        }
+      },
+      "title": "Shared Modular Recurrence in Contextual MDPs for Universal Morphology Control",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "System Design",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2506.08630"
     },
     "b32e9b847135398762b9f07d35cf91524321a4ec5b7684b5ff2392213918b73a": {
       "image_url": null,
@@ -9142,7 +9654,7 @@
     },
     "bd2a7f12ec033efae496309323fbceb5a04f5cd0ef5d7e044fd5193346817f56": {
       "image_url": null,
-      "last_seen": "2026-11-02T17:39:44.140626Z",
+      "last_seen": "2026-11-03T15:41:50.557960Z",
       "published_at": "2020-01-23T08:00:00Z",
       "source": "OpenAI News",
       "source_type": "rss",

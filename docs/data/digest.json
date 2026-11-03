@@ -1,6 +1,88 @@
 {
   "articles": [
     {
+      "id": "b15b0c24f0783ade1b2a1f634b4d84772e1523464ed59000e99c9aec8c93a13e",
+      "image_url": null,
+      "published_at": "2026-11-03T05:00:00Z",
+      "source": "arXiv cs.AI",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Universal controller aims to handle any robot morphology, improving computational and data efficiency.",
+            "Uses contextual info and modular structure in deep RL agents; transformer-based architecture with shared modular recurrence to recover partially available features.",
+            "Demonstrated substantial zero\u2011shot generalization on unseen MuJoCo robots across four environments, improving performance on varied dynamics, kinematics, and topologies."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Universal robot controller uses contextual info about robot properties to adapt to many shapes.",
+            "A transformer architecture with shared modular recurrence lets the agent recover missing context through interactions, improving control across different robot designs.",
+            "Tested on many MuJoCo robots, the method shows large gains in zero\u2011shot generalization to unseen dynamics, kinematics, and topologies in four environments."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Transformer-based architecture with shared modular recurrence for universal morphology control, leveraging partial contextual features recovered via modular interactions.",
+            "Evaluated on MuJoCo robots, achieving substantial zero\u2011shot generalization across unseen dynamics, kinematics, and topologies.",
+            "Demonstrated in four distinct environments, improving computational and data efficiency for multi\u2011robot control."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Shared Modular Recurrence in Contextual MDPs for Universal Morphology Control",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "System Design",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2506.08630"
+    },
+    {
+      "id": "28b6826b8529de1ad133514443d8a814b2d76fa7db03197dcb1b1f103a0494de",
+      "image_url": null,
+      "published_at": "2026-11-03T05:00:00Z",
+      "source": "arXiv cs.AI",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "WeFair introduces a fidelity\u2011aware human\u2011feedback curriculum for short\u2011video query rewriting, mitigating intent drift by balancing context, preference, and verification stages.",
+            "The system first mines real user queries and reformulations, then applies supervised fine\u2011tuning from context\u2011to\u2011query learning to reasoning and direct prediction.",
+            "Subsequent stages use preference optimization on consumption feedback and policy optimization that rewards exact agreement with target reformulations to constrain intent drift."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "WeFair improves short\u2011video search by rewriting ambiguous user queries into concise, personalized versions while keeping latency low.",
+            "It uses a three\u2011stage human\u2011feedback system\u2014demonstration, preference, verification\u2014to align models with users\u2019 true needs and avoid drifting toward engaging content.",
+            "The method trains with a curriculum: first large\u2011scale context learning, then preference learning from consumption, finally policy checks that the rewritten query matches the target."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "WeFair introduces a fidelity\u2011aware curriculum for short\u2011video query rewriting, progressing from demonstration to preference to verification stages to preserve user intent under latency constraints.",
+            "The demonstration stage uses supervised fine\u2011tuning from large\u2011scale context\u2011to\u2011query learning to direct prediction on mined user reformulations and preservation targets.",
+            "Preference optimization learns relative preferences from subsequent consumption feedback, while verification employs group relative policy optimization to reward exact agreement, mitigating intent drift."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "WeFair: Fidelity-Aware Alignment from Human Feedback for Personalized Query Rewriting in Short-Video Search",
+      "topics": [
+        "LLMs",
+        "System Design",
+        "Machine Learning",
+        "AI Agents"
+      ],
+      "url": "https://arxiv.org/abs/2610.16927"
+    },
+    {
       "id": "064956c241761010954d0f6f0b2e2bf3169aa21109c84bb574d71bbe5209a134",
       "image_url": null,
       "published_at": "2026-11-02T17:16:17Z",
@@ -38,6 +120,45 @@
         "Machine Learning"
       ],
       "url": "https://subvocal.company/"
+    },
+    {
+      "id": "b00f3c61979d2dea4922d18a9b712fc6f1c29b983a9b8149920f2091a4b92746",
+      "image_url": null,
+      "published_at": "2026-11-02T17:16:17Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Subvocal Company (YC F26) develops smart glasses that decode silent mouth movements into text, enabling noise\u2011free computer interaction at speech speed.",
+            "The team, former Georgia Tech CS students, built a prototype using EMG electrodes in 36 hours at TreeHacks, achieving letter\u2011level accuracy.",
+            "Demonstrated in a YC video, the system works even without lip movement, capturing internal speech signals for discreet, real\u2011time text output."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Smart glasses let users speak silently; mouth movements or even internal speech are captured and converted to text at normal speaking speed.",
+            "The founders, former Georgia Tech CS students, built a prototype using EMG electrodes on the face, achieving letter\u2011level recognition in a 36\u2011hour hackathon.",
+            "They emphasize privacy and convenience: the system works without opening the mouth, making it suitable for quiet or public environments."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Smart glasses use RF sensing inside the mouth to decode silent speech into text at speech speed, even without lip movement.",
+            "The system can be fine\u2011tuned for \u201cinternal speech\u201d (closed\u2011mouth mouthing) and was demonstrated by a YC founder in a YouTube video.",
+            "The founders, former Georgia Tech CS students, prototyped the idea with EMG electrodes in 36 hours, achieving letter\u2011level decoding."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Show HN: Subvocal \u2013 Talk to your computer without making noise",
+      "topics": [
+        "Backend",
+        "Machine Learning"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50340088"
     },
     {
       "id": "3e8a8aa6133203ad0272a68b6ba234b137d61e40b6918cd0dde479e511d07cc0",
@@ -119,6 +240,161 @@
         "Cloud"
       ],
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/"
+    },
+    {
+      "id": "4c20a27ee0eed34e4480b8898204bb2511fea643fdd68eb11ccd4369ffad7b4f",
+      "image_url": null,
+      "published_at": "2026-11-02T16:25:26Z",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Interactive 3D voxel map of Warsaw city centre, inspired by Minecraft and MagicaVoxel, allowing date/time/weather changes and pedestrian control.",
+            "Built from open datasets: OpenStreetMap, GUGiK/Geoportal LiDAR, aerial imagery, and Warsaw tree database for seasonal foliage.",
+            "Open-source project on GitHub, works best on desktop, mobile support, initial load may be slow, invites reuse."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Interactive 3D voxel map of Warsaw's city centre, inspired by Minecraft and MagicaVoxel, lets users change date, time, weather, and explore streets.",
+            "Users can click pedestrians to control them, a nod to Dungeon Keeper; works best on desktop, mobile support added, initial load may be slow.",
+            "Built from open datasets: OpenStreetMap for streets, GUGiK LiDAR for building heights and trees, city tree database for species, all open-source on GitHub."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "Voxel-based interactive 3D map of Warsaw\u2019s city centre, inspired by Minecraft and MagicaVoxel, with date, time, weather controls and pedestrian interaction.",
+            "Built from OpenStreetMap, GUGiK LiDAR, aerial imagery, and Warsaw tree database, providing accurate building heights, colours, and seasonal foliage.",
+            "Open-source on GitHub (stared/warsaw-vibe-voxel); best on desktop, mobile\u2011friendly, but initial load can be slow."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Show HN: Warsaw in voxels \u2013 An interactive 3D map of the city centre",
+      "topics": [
+        "Backend"
+      ],
+      "url": "https://p.migdal.pl/warsaw-vibe-voxel/"
+    },
+    {
+      "id": "277870ffc8d71544c0465c137654062f6f2bf7e7d7a1ec8af9071c966d86edc3",
+      "image_url": null,
+      "published_at": "2026-11-02T15:30:00Z",
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "OpenAI scaled Git by creating Pando, a backend that supports large-scale development.",
+            "Pando remains Git-compatible, enabling existing workflows while handling massive data.",
+            "The system supports Codex\u2019s extensive code generation, ensuring efficient version control at scale."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "OpenAI needed a way to manage huge codebases, so they created Pando, a system that works like Git but can handle far more data.",
+            "Pando is Git\u2011compatible, meaning developers can use familiar commands while the backend stores and processes code at a scale Codex requires.",
+            "This design lets OpenAI\u2019s large language models train on diverse code, improving AI coding tools without slowing down everyday development workflows."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "OpenAI scaled Git by creating Pando, a backend that mirrors Git semantics while handling massive codebases.",
+            "Pando supports full Git compatibility, enabling existing tools and workflows to operate without modification.",
+            "Designed to support Codex\u2019s large\u2011scale development, Pando handles millions of commits and concurrent users efficiently."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Scaling Git at OpenAI",
+      "topics": [
+        "Backend",
+        "LLMs"
+      ],
+      "url": "https://openai.com/index/scaling-git-at-openai"
+    },
+    {
+      "id": "badcddece32c5b3e2e2bb497d4858efd72e2d0c4dd2625d549b8ea6619a972e8",
+      "image_url": null,
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "LLM-based visit preparation agent guided patients before appointments, gathering context, setting expectations, and generating prioritized questions.",
+            "In a randomized study of 802 adults, the agent achieved 16.6% higher comprehensive preparation and 8.5% higher context alignment than control.",
+            "Patient surveys reported 16.8% greater visit preparedness, 14.3% higher confidence in questions, and improved safety and appropriateness across all arms."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "Study tested an AI chatbot that helps patients prepare for doctor visits by collecting medical info, setting expectations, and creating a question list.",
+            "In a randomized trial with 802 U.S. adults, the AI tool improved preparation by 16.6% and patient confidence by 14.3% compared to a basic chatbot.",
+            "The AI maintained safety and appropriateness, with 98.9% of sessions matching patients\u2019 health context, showing it can reliably support visit readiness."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "LLM\u2011based visit prep agent (standard/concise) collected clinical context, set expectations, generated prioritized questions and summary, outperforming control in 866 Google Health app sessions.",
+            "Clinician reviews: agent achieved 16.6% higher comprehensive prep (67.2% vs 50.6%) and 8.5% higher context alignment (98.9% vs 90.4%).",
+            "Patient surveys: 16.8% higher preparedness, 14.3% higher confidence in questions, with 12% higher overall readiness, while maintaining medical safety and appropriateness."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "A prospective randomized study of patient-centered AI for clinical visit preparation",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "Productivity",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.41437"
+    },
+    {
+      "id": "e04acf25e83a1c9dfc237bb0de6bf694c783e3cdc551f1d23a14c73fbaa3530c",
+      "image_url": null,
+      "published_at": "2026-11-02T05:00:00Z",
+      "source": "arXiv Machine Learning",
+      "source_type": "arxiv",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "Study compares centralized, consensus, and independent LLM teams in perimeter defense simulation, measuring breach rates under varied network conditions.",
+            "Consensus team achieved lowest breach rate (15%), while central commander and independent agents had 32% and 29% respectively; limited radio range increased commander breaches.",
+            "Adding a one\u2011sentence forewarning in prompts reduced misidentification of disguised intruders from ~60% to 0\u201125%, highlighting prompt design impact."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [],
+          "status": "failed"
+        },
+        "technical": {
+          "bullets": [
+            "Auction-based consensus team achieved 15% breach rate, beating central commander (32%) and independent agents (29%) across five network conditions; limited radio range only affected commander.",
+            "LLM authority raised breaches by 38 points; intruders disguised as taxidermy bird drones misidentified 59\u201161% of the time, dropping to 0\u201125% with a forewarning prompt.",
+            "Dedicated external conflict resolution protocol in the LLM team yielded the fewest breaches; code available at https://github.com/the-kas-lab/consensus-within-competition-between."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Consensus Within, Competition Between: Decentralized LLM Teams for Perimeter Defense",
+      "topics": [
+        "AI Agents",
+        "LLMs",
+        "System Design",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2610.41044"
     },
     {
       "id": "e57b899ea5daf33b14646a150a216795837881e2aa3ef9c03d905100cc2f6ea7",
@@ -205,82 +481,126 @@
       "url": "https://arxiv.org/abs/2610.40738"
     },
     {
-      "id": "e04acf25e83a1c9dfc237bb0de6bf694c783e3cdc551f1d23a14c73fbaa3530c",
+      "id": "302a957140f0715792b6425ed35d01df121a617ac7cfaf6d2212f6cd62b3007a",
       "image_url": null,
       "published_at": "2026-11-02T05:00:00Z",
-      "source": "arXiv Machine Learning",
+      "source": "arXiv cs.AI",
       "source_type": "arxiv",
       "summaries": {
         "balanced": {
           "bullets": [
-            "Study compares centralized, consensus, and independent LLM teams in perimeter defense simulation, measuring breach rates under varied network conditions.",
-            "Consensus team achieved lowest breach rate (15%), while central commander and independent agents had 32% and 29% respectively; limited radio range increased commander breaches.",
-            "Adding a one\u2011sentence forewarning in prompts reduced misidentification of disguised intruders from ~60% to 0\u201125%, highlighting prompt design impact."
+            "Test\u2011time scaling (TTS) improves agent performance by sampling multiple trajectories, but parallel execution is impractical in shared, persistent environments.",
+            "Agentic World Modeling (AWM) reframes next\u2011observation prediction as a multi\u2011turn evidence\u2011acquisition task, querying the real environment via safe read\u2011only interfaces.",
+            "Integrated with TTS, AWM enables parallel exploration on a single shared environment, outperforming single\u2011shot and trained world\u2011model baselines by 40% and 12% respectively."
           ],
           "status": "ok"
         },
         "beginner_friendly": {
-          "bullets": [],
-          "status": "failed"
+          "bullets": [
+            "TTS lets language\u2011model agents test many action paths, but real systems can\u2019t run all at once due to shared workspaces and irreversible actions.",
+            "AWM replaces one\u2011shot simulations with step\u2011by\u2011step evidence gathering: the agent safely queries the real environment, reasons, and constructs the next observation without altering shared state.",
+            "On \u03c4\u2011bench, AppWorld, and OfficeBench, AWM beats single\u2011shot simulation by ~40% and trained world\u2011model baselines by ~12%, showing interactive, read\u2011grounded simulation is safer and better."
+          ],
+          "status": "ok"
         },
         "technical": {
           "bullets": [
-            "Auction-based consensus team achieved 15% breach rate, beating central commander (32%) and independent agents (29%) across five network conditions; limited radio range only affected commander.",
-            "LLM authority raised breaches by 38 points; intruders disguised as taxidermy bird drones misidentified 59\u201161% of the time, dropping to 0\u201125% with a forewarning prompt.",
-            "Dedicated external conflict resolution protocol in the LLM team yielded the fewest breaches; code available at https://github.com/the-kas-lab/consensus-within-competition-between."
+            "Agentic World Modeling (AWM) reframes next-observation prediction as a multi-turn evidence-acquisition task, querying real environments via safe read-only interfaces.",
+            "AWM constructs resulting observations through executable computation without mutating shared state, enabling parallel trajectory exploration over a single shared environment.",
+            "On \u03c4-bench, AppWorld, and OfficeBench, AWM outperforms single-shot simulation by 40.07% and trained world-model baseline by 12.36% on average."
           ],
           "status": "ok"
         }
       },
-      "title": "Consensus Within, Competition Between: Decentralized LLM Teams for Perimeter Defense",
+      "title": "Agentic World Modeling for Agent Test-time Scaling without Environment Replica",
       "topics": [
         "AI Agents",
         "LLMs",
-        "System Design",
-        "Machine Learning"
+        "Backend",
+        "DevOps",
+        "Cloud"
       ],
-      "url": "https://arxiv.org/abs/2610.41044"
+      "url": "https://arxiv.org/abs/2610.40927"
     },
     {
-      "id": "badcddece32c5b3e2e2bb497d4858efd72e2d0c4dd2625d549b8ea6619a972e8",
+      "id": "16e6a73aa3de794aedd9e279f8f5dc2434e89b849f7223277098ea451b3e429a",
       "image_url": null,
       "published_at": "2026-11-02T05:00:00Z",
-      "source": "arXiv Machine Learning",
+      "source": "arXiv cs.AI",
       "source_type": "arxiv",
       "summaries": {
         "balanced": {
           "bullets": [
-            "LLM-based visit preparation agent guided patients before appointments, gathering context, setting expectations, and generating prioritized questions.",
-            "In a randomized study of 802 adults, the agent achieved 16.6% higher comprehensive preparation and 8.5% higher context alignment than control.",
-            "Patient surveys reported 16.8% greater visit preparedness, 14.3% higher confidence in questions, and improved safety and appropriateness across all arms."
+            "Introduces ReX-GG, a lightweight LLM ensemble pipeline for relation extraction and graph generation, using JSON outputs and peer-review ranking to reduce hallucinations.",
+            "Applied to English popular science articles, extracting four relation types (strong causation, weak causation, contrastive, compositional) and producing color\u2011coded HTML causal graphs.",
+            "Evaluated via anonymous user study, achieving 0.778 perceived accuracy versus human gold standard; framework is modular, API\u2011friendly, open\u2011licensed for reproducibility."
           ],
           "status": "ok"
         },
         "beginner_friendly": {
           "bullets": [
-            "Study tested an AI chatbot that helps patients prepare for doctor visits by collecting medical info, setting expectations, and creating a question list.",
-            "In a randomized trial with 802 U.S. adults, the AI tool improved preparation by 16.6% and patient confidence by 14.3% compared to a basic chatbot.",
-            "The AI maintained safety and appropriateness, with 98.9% of sessions matching patients\u2019 health context, showing it can reliably support visit readiness."
+            "Current LLM ensembles are heavy, rely on token analysis, risk hallucination, and can fail at pipeline stages.",
+            "ReX\u2011GG offers a lightweight, customizable ensemble that outputs JSON, uses peer\u2011review ranking, and reduces hallucination and single\u2011model failures.",
+            "It was tested on extracting four relation types from science articles, producing color\u2011coded HTML graphs, and users rated 0.778 accuracy versus a gold standard."
           ],
           "status": "ok"
         },
         "technical": {
           "bullets": [
-            "LLM\u2011based visit prep agent (standard/concise) collected clinical context, set expectations, generated prioritized questions and summary, outperforming control in 866 Google Health app sessions.",
-            "Clinician reviews: agent achieved 16.6% higher comprehensive prep (67.2% vs 50.6%) and 8.5% higher context alignment (98.9% vs 90.4%).",
-            "Patient surveys: 16.8% higher preparedness, 14.3% higher confidence in questions, with 12% higher overall readiness, while maintaining medical safety and appropriateness."
+            "Lightweight ensemble pipeline (ReX\u2011GG) coordinates multiple LLMs, outputs JSON, uses anonymous peer\u2011review ranking to curb hallucinations and single\u2011model failures.",
+            "Applied to English science articles, extracts four relation types (strong/weak causation, contrastive, compositional), canonises nodes, and renders interactive colour\u2011coded HTML causal graphs.",
+            "User study shows 0.778 perceived accuracy vs. human gold standard; modular design supports API or in\u2011house LLM deployment, released open\u2011source for reproducibility."
           ],
           "status": "ok"
         }
       },
-      "title": "A prospective randomized study of patient-centered AI for clinical visit preparation",
+      "title": "ReX-GG: a LLM Ensemble Pipeline for Relation-extraction and Graph Generation",
       "topics": [
-        "AI Agents",
         "LLMs",
+        "Backend",
+        "System Design",
         "Productivity",
-        "Machine Learning"
+        "AI Agents"
       ],
-      "url": "https://arxiv.org/abs/2610.41437"
+      "url": "https://arxiv.org/abs/2610.41901"
+    },
+    {
+      "id": "3e4cd1e3871dc6c4ca350785836e987a02249c1fce0d6c2c14266d1b5697c950",
+      "image_url": null,
+      "published_at": "2026-11-01T21:36:00Z",
+      "source": "GitHub Blog",
+      "source_type": "rss",
+      "summaries": {
+        "balanced": {
+          "bullets": [
+            "GitHub\u2019s 14th annual Game Off game jam returns this November, inviting developers to create games over a month-long period.",
+            "The theme for 2026 is SHIFT, encouraging ideas like changing gears, swapping perspectives, bending reality, or pressing a key.",
+            "Participants can explore creative interpretations of SHIFT, with the event highlighted on The GitHub Blog."
+          ],
+          "status": "ok"
+        },
+        "beginner_friendly": {
+          "bullets": [
+            "GitHub\u2019s 14th annual Game Off game jam returns this November, inviting developers to create games in a month-long competition.",
+            "The theme SHIFT encourages games that change gears, swap perspectives, bend reality, or simply press a key to alter gameplay.",
+            "Participants must build a playable game inspired by SHIFT within the month, showcasing creativity and technical skill."
+          ],
+          "status": "ok"
+        },
+        "technical": {
+          "bullets": [
+            "GitHub\u2019s 14th annual Game Off returns November, a month-long game jam encouraging developers to create games around the theme SHIFT.",
+            "Participants are invited to explore mechanics like changing gears, swapping perspectives, bending reality, or triggering actions via a single key press.",
+            "The event promotes creative experimentation, with emphasis on innovative gameplay concepts tied to the SHIFT theme."
+          ],
+          "status": "ok"
+        }
+      },
+      "title": "Game Off 2026: The theme is SHIFT",
+      "topics": [
+        "Productivity"
+      ],
+      "url": "https://github.blog/open-source/gaming/game-off-2026-the-theme-is-shift/"
     },
     {
       "id": "6e57dee758dbd144461f310d30318f1ecf9fb7e9af4d6e210813431f76f2427c",
@@ -1353,382 +1673,16 @@
         "AI Agents"
       ],
       "url": "https://arxiv.org/abs/2610.35890"
-    },
-    {
-      "id": "1e3ebf94e41ebe19793bfa16d9a1ceac171abfb39683d16886169781f84081b8",
-      "image_url": null,
-      "published_at": "2026-10-27T15:00:00Z",
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Retell leverages OpenAI models to support 100 million monthly calls.",
-            "GPT-6 Astra achieves top performance on Retell\u2019s voice agent benchmark.",
-            "Codex contributes to a $1.6M annual revenue run rate per employee."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Retell uses OpenAI models to power 100 million monthly calls.",
-            "GPT-6 Astra is a new model that outperforms Retell\u2019s voice agent tests.",
-            "Codex, an OpenAI code\u2011generation tool, helps Retell reach $1.6 million annual revenue per employee."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Retell leverages OpenAI's GPT-6 Astra to achieve top performance on its voice agent benchmark, supporting 100M monthly calls.",
-            "Codex integration drives revenue, enabling a $1.6M annual run rate per employee for the company.",
-            "The combination of GPT-6 Astra and Codex underpins Retell\u2019s scalable voice AI platform, powering millions of interactions daily."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Retell uses OpenAI models to help power 100M monthly calls",
-      "topics": [
-        "AI Agents",
-        "LLMs"
-      ],
-      "url": "https://openai.com/index/retell-ai"
-    },
-    {
-      "id": "c417f8e3d39d0b893c07541bfe85fce19056b39882f88193551609651d5af4ff",
-      "image_url": null,
-      "published_at": "2026-10-27T07:00:00Z",
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "OpenAI and Oracle are expanding their partnership to integrate business applications into ChatGPT.",
-            "The collaboration will embed AI agents within ChatGPT, enhancing user interaction with enterprise tools.",
-            "Oracle will leverage this integration to launch new offerings powered by OpenAI\u2019s technology."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "OpenAI and Oracle expand their partnership to integrate more services.",
-            "ChatGPT will host business applications and AI agents from Oracle.",
-            "The collaboration powers new Oracle products and enhances AI capabilities."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "OpenAI and Oracle expand partnership to integrate Oracle business applications into ChatGPT, enabling users to access enterprise tools directly within the chat interface.",
-            "The collaboration introduces AI agents that can interact with Oracle services inside ChatGPT, providing automated assistance for business workflows and data queries.",
-            "New Oracle offerings will be powered by OpenAI\u2019s models, leveraging GPT technology to enhance application functionality and deliver advanced AI-driven features."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-      "topics": [
-        "AI Agents",
-        "LLMs"
-      ],
-      "url": "https://openai.com/index/oracle-apps-in-chatgpt"
-    },
-    {
-      "id": "669a89ad8edada24bffac2699c7d45a8609885985a912b670e725687d9a0f38b",
-      "image_url": null,
-      "published_at": "2026-10-27T04:30:00Z",
-      "source": "Kubernetes Blog",
-      "source_type": "rss",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Kubernetes announces the Workload Conformance Working Group to create a shared standard for how workloads behave at runtime.",
-            "The group seeks input from workload builders and cluster operators to address issues like disruption tolerance, API deprecation, and unnecessary privilege or resource usage.",
-            "Deliverables include a specification of workload behavior for each Kubernetes minor version, providing a repeatable baseline for operators and maintainers."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Announced a new Workload Conformance Working Group to create a shared standard for how applications (workloads) behave on Kubernetes clusters.",
-            "Current lack of workload tests forces cluster operators to manually check each app for issues like disruption tolerance, API changes, unnecessary privileges, and unused resources.",
-            "The group will deliver a specification of workload behavior for each Kubernetes minor version, enabling repeatable tests and consistent assessments across environments."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Workload Conformance WG creates runtime behavior standard for Kubernetes workloads, filling gap left by cluster-only conformance tests.",
-            "It gathers input from workload builders and cluster operators to address issues like disruption tolerance, API deprecation, privilege misuse, and resource reservation.",
-            "Deliverable: version\u2011specific specification of workload behavior for each Kubernetes minor release, enabling repeatable, automated assessment."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Announcing the Workload Conformance Working Group",
-      "topics": [
-        "Backend",
-        "System Design",
-        "DevOps",
-        "Productivity"
-      ],
-      "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"
-    },
-    {
-      "id": "01a827110fafae3fdaddaf3f4d0f4edd642cde6e7f572385f5547c9cd4449970",
-      "image_url": null,
-      "published_at": "2026-10-27T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "AIPC is an agent-based workflow that uses evidence from toolchains, runtimes, and profiling to guide deployment of PyTorch inference projects on dedicated accelerators.",
-            "It addresses cross-layer challenges\u2014model formats, quantization, operator support\u2014by structuring skills for model adaptation, artifact building, execution, accuracy repair, and performance tuning.",
-            "Evaluation on Qualcomm QAIRT NPU shows significant gains: 6/7 Whisper-Small models meet accuracy/latency targets, YOLO-Worldv2 achieves 2.79\u00d7 speedup versus 1.6\u00d7 control."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "AIPC is a method that uses AI agents to guide the conversion of PyTorch models into hardware-ready artifacts for devices like NPUs (neural processing units).",
-            "It tackles cross-layer issues\u2014differences in model formats, quantization (reducing precision), operator support, and toolchain interfaces\u2014by combining structured skills, runtime evidence, and profiling data.",
-            "In tests on Qualcomm\u2019s on-device NPU, AIPC improved accuracy and latency for Whisper-Small and sped up YOLO-Worldv2 by up to 2.8\u00d7 compared to controls."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "AIPC is an LLM\u2011driven agent workflow using structured Skills, toolchain, runtime, and profiling evidence to diagnose and repair cross\u2011layer issues in PyTorch inference on NPUs.",
-            "It converts PyTorch/ONNX models into hardware\u2011runtime artifacts, managing quantization flows, operator support, and toolchain interfaces for dedicated accelerators such as Qualcomm QAIRT.",
-            "Evaluation on QAIRT NPU shows 6/7 Whisper\u2011Small runs meet accuracy/latency targets, while YOLO\u2011Worldv2 achieves 2.791\u00d7 speedup versus 1.599\u00d7 control."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "AIPC: Evidence-Guided Agent Workflows for PyTorch Project Deployment",
-      "topics": [
-        "AI Agents",
-        "LLMs",
-        "Backend",
-        "System Design",
-        "Machine Learning",
-        "Productivity"
-      ],
-      "url": "https://arxiv.org/abs/2610.34890"
-    },
-    {
-      "id": "6b40386db013a8785e9fd9553bfb6bd7401b3ea0e204f2f6b11ca58d12a65a8f",
-      "image_url": null,
-      "published_at": "2026-10-27T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Introduces a role-based difficulty profile for ontology-grounded NL-to-DSL parsing, highlighting Input, Generator, Output, Validator, Repairer roles.",
-            "Identifies seven key variables: input sufficiency, context availability, grounding complexity, template fit, vocabulary coverage, validation strength, error observability.",
-            "Emphasizes that failures stem from structural issues, not just weak models, and suggests qualitative assessment to diagnose workflow bottlenecks."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "The paper studies translating language into ontology\u2011based DSL (domain\u2011specific language) statements, noting that syntax is easier than meaning and failures stem from data model gaps.",
-            "The authors propose a diagnostic \u201cdifficulty profile\u201d that maps seven factors\u2014input sufficiency, context, grounding, template fit, vocabulary, validation, error visibility\u2014onto five workflow roles.",
-            "Practitioners build the profile by qualitatively judging evidence, helping them identify whether problems lie with the input, generator, output, validator, or repairer."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Introduces role-level difficulty profile for ontology-grounded NL-to-DSL parsing, focusing on ABox DSL generation.",
-            "Profile includes five roles (Input, Generator, Output, Validator, Repairer) and variables: input sufficiency, context availability, grounding complexity, template fit, vocabulary coverage, validation strength, error observability.",
-            "Highlights structural failure sources\u2014insufficient input, weak grounding, template/vocabulary gaps, weak validation, non-local repair\u2014over weak generator models, enabling qualitative evidence-based diagnosis."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Before Blaming the LLM, Diagnose the Workflow: A Role-Level Difficulty Profile for Translating Natural Language into Ontology-Grounded Statements",
-      "topics": [
-        "LLMs",
-        "Backend",
-        "DevOps",
-        "Productivity",
-        "AI Agents"
-      ],
-      "url": "https://arxiv.org/abs/2610.35267"
-    },
-    {
-      "id": "6b771939fc11946c99e7d69a9cde11aee758d3562d2a86b59b826c5864fd6f1d",
-      "image_url": null,
-      "published_at": "2026-10-27T04:00:00Z",
-      "source": "arXiv Machine Learning",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "RADIANT is an object-centric transformer that models global illumination without optimization, using 32 surface-patch tokens per object to keep attention length independent of mesh resolution.",
-            "The architecture employs invariant form-factor attention, embedding geometric distances and orientations into SE(3)-invariant query-key products, avoiding O(N^2) bias matrices.",
-            "A single network combines an inter-object scene transformer and a view decoder, rendering images from point inputs while cross-attending scene tokens for visibility."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "RADIANT is a neural renderer (a network that creates images) that predicts realistic lighting for new 3D scenes without per-scene tuning or slow ray tracing.",
-            "It represents each object with 32 surface tokens, keeping the model\u2019s attention size constant no matter how many mesh triangles exist.",
-            "The transformer (a sequence network) learns how light moves between objects using geometry\u2011aware attention, then a decoder turns the results into images from camera angle."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "RADIANT uses 32 surface-patch tokens per object, decoupling attention length from mesh resolution for feed\u2011forward global illumination.",
-            "An inter\u2011object transformer models 3D radiative exchange; invariant form\u2011factor attention embeds SE(3)-invariant geometry into query\u2011key dot products weighted by learned area/material gains.",
-            "A view decoder renders images from target camera poses, with camera rays cross\u2011attending scene tokens guided by depth\u2011tested point splats, avoiding per\u2011scene optimization."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "RADIANT: Object-Centric Feed-Forward Global Illumination",
-      "topics": [
-        "LLMs",
-        "Backend",
-        "System Design",
-        "Machine Learning"
-      ],
-      "url": "https://arxiv.org/abs/2610.32075"
-    },
-    {
-      "id": "ce766c65d943bee9ef4fb8f07e27e925ce8f6d4708978e5ee649585903eddeb9",
-      "image_url": null,
-      "published_at": "2026-10-27T04:00:00Z",
-      "source": "arXiv Machine Learning",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [],
-          "status": "failed"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Kolibri is a 78.1\u2011billion\u2011parameter English\u2011German mixture\u2011of\u2011experts transformer (uses specialized sub\u2011models) that uses only 3.46 billion active parameters per token, released under Apache 2.0.",
-            "Trained on 24 trillion tokens, German >20 % of data, plus 2 trillion curated and synthetic German tokens.",
-            "Fine\u2011tuned with reinforcement learning on 1.2 million tasks, it activates 4.4 % of parameters per token and ranks on the Pareto frontier (best quality\u2011cost trade\u2011off)."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "78.1B total parameters, 3.46B active per token, open weights Apache 2.0.",
-            "Trained on 24T tokens, >20% German, 2T curated German, synthetic, supervised fine\u2011tuning + 1.2M RL tasks (reasoning, tool use, code, retrieval).",
-            "Pareto\u2011frontier quality vs serving cost in English/German, built on Kolibri Origin, Model Factory pipeline."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "Kolibri: A Sovereign European Model on the Pareto Frontier",
-      "topics": [
-        "AI Agents",
-        "LLMs",
-        "System Design",
-        "Machine Learning"
-      ],
-      "url": "https://arxiv.org/abs/2610.31945"
-    },
-    {
-      "id": "e11faf2f31ca56eddb02478eb7c11f92a849f003ea5d769d41afdeacb594175b",
-      "image_url": null,
-      "published_at": "2026-10-27T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Introduces an economic model to evaluate LLM adoption in operational information systems, addressing uncertainty with Monte Carlo simulations and benchmark-centered random variables.",
-            "Applies the model to Security Operations Centers, mapping workflows to standards and assessing productivity gains versus costs for both cloud API and self-hosted LLMs.",
-            "Findings show ROI is context-dependent, with automation benefits gated by efficiency assumptions, and provide probability of profitability and Value at Risk for each configuration."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "The paper creates a cost\u2011benefit model for using large language models (LLMs) in data\u2011heavy tasks, helping firms decide if the investment pays off.",
-            "It treats uncertain factors as random variables, runs many simulations, and shows probability of profit, risk of loss, and key drivers for each setup.",
-            "Applied to Security Operations Centers, the model maps tasks to standards, weighs LLM gains against costs like cloud use, hardware, and fixing mistakes."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "Economic model uses random variables and Monte Carlo simulation to estimate ROI for LLM adoption in info systems, providing profitability probability and Value at Risk.",
-            "Applied to SOCs, model maps workflows to standards, identifies LLM\u2011suitable tasks, and weighs alert\u2011volume driven gains against inference, infrastructure, and error\u2011remediation costs.",
-            "Findings show adoption economics vary by context; automation is a lever but gated by factors like LLM efficiency and deployment choice (cloud API vs self\u2011hosted)."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "From Hype to ROI: An Economic Model for LLM Adoption in Information Systems and Security Operations",
-      "topics": [
-        "LLMs",
-        "Backend",
-        "Cloud",
-        "Productivity",
-        "AI Agents"
-      ],
-      "url": "https://arxiv.org/abs/2610.33352"
-    },
-    {
-      "id": "ef51b778727bac9022dbe27c482a75618112a5a488c7c9bae0fdb8316610dc2c",
-      "image_url": null,
-      "published_at": "2026-10-27T04:00:00Z",
-      "source": "arXiv cs.AI",
-      "source_type": "arxiv",
-      "summaries": {
-        "balanced": {
-          "bullets": [
-            "Study examines how pre\u2011trained model size affects causal learning, using two Qwen 2.5\u2011based systems: CausalLLM for scalar outcomes and CausalGen for treatment\u2011conditioned generation.",
-            "Backbone growth 0.5B\u21921.5B gives mixed scalar results on IHDP but raises CodeGen pass@1 from 0.267 to 0.575 and treatment\u2011effect score from 0.231 to 0.515.",
-            "Narrative inputs reduce CausalLLM error (1.842\u21921.780) and improve over tabular by 3.4%, but small backbones, varied data, and no intermediate tests limit conclusions."
-          ],
-          "status": "ok"
-        },
-        "beginner_friendly": {
-          "bullets": [
-            "Pre-trained model size (capacity) affects causal learning performance, but results vary across tasks.",
-            "Larger backbones improve code generation accuracy and treatment-effect scoring, but scalar outcome estimates show mixed gains.",
-            "Input format matters: narrative inputs slightly lower error compared to tabular, showing representation and format influence beyond model size."
-          ],
-          "status": "ok"
-        },
-        "technical": {
-          "bullets": [
-            "CausalLLM uses Qwen 2.5 backbones (0.5B\u20131.5B) with treatment\u2011specific heads to estimate scalar potential outcomes; 0.5B model sees 3.4% PEHE drop with narrative inputs.",
-            "CausalGen uses soft\u2011prefix SFT and preference alignment to generate treatment\u2011conditioned code; 1.5B backbone raises CodeGen pass@1 0.267\u21920.575 and treatment\u2011effect 0.231\u21920.515.",
-            "On IHDP, scaling from 0.5B to 1.5B yields mixed scalar\u2011estimation gains, supporting a capacity\u2011adaptation alignment hypothesis rather than a universal scaling law."
-          ],
-          "status": "ok"
-        }
-      },
-      "title": "When Does Pre-Trained Capacity Help Causal Learning? From Scalar Prediction to Counterfactual Post-Training",
-      "topics": [
-        "LLMs",
-        "Backend",
-        "System Design",
-        "Machine Learning",
-        "AI Agents"
-      ],
-      "url": "https://arxiv.org/abs/2610.33311"
     }
   ],
-  "generated_at": "2026-11-02T17:39:44.140626Z",
+  "generated_at": "2026-11-03T15:41:50.557960Z",
   "topic_counts": {
-    "AI Agents": 32,
-    "LLMs": 33,
-    "Machine Learning": 21,
-    "Other": 27,
-    "Productivity": 15,
-    "System Design": 17
+    "AI Agents": 29,
+    "Backend": 13,
+    "LLMs": 30,
+    "Machine Learning": 20,
+    "Other": 25,
+    "System Design": 15
   },
   "topics": [
     "AI Agents",
