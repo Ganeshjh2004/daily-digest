@@ -9,10 +9,7 @@
 
 name: Daily Digest
 
-on:
-  schedule:
-    # 08:00 UTC every day — must match SCHEDULE_UTC_HOUR = 8 in docs/config.js
-    
+on: 
   workflow_dispatch: {}
 
 permissions:
